@@ -1,0 +1,1453 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>临夏州"一县一企一策"涉外企业外汇服务手册</title>
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
+<style>
+:root {
+  --primary: #1a3a5c;
+  --primary-dark: #0f2540;
+  --primary-light: #2c5282;
+  --accent: #c9a96e;
+  --accent-light: #e0c99a;
+  --accent-dark: #a88a4e;
+  --bg: #f7f5f0;
+  --bg-card: #ffffff;
+  --bg-sidebar: #1a3a5c;
+  --text-primary: #1a202c;
+  --text-secondary: #4a5568;
+  --text-muted: #718096;
+  --text-light: #e2e8f0;
+  --border: #e2e8f0;
+  --border-light: #edf2f7;
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.08);
+  --shadow-md: 0 4px 12px rgba(0,0,0,0.1);
+  --shadow-lg: 0 10px 30px rgba(0,0,0,0.12);
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--bg);
+  color: var(--text-primary);
+  line-height: 1.8;
+  font-size: 15px;
+}
+.sidebar {
+  position: fixed; left: 0; top: 0;
+  width: 280px; height: 100vh;
+  background: linear-gradient(180deg, var(--primary-dark) 0%, var(--primary) 100%);
+  color: var(--text-light);
+  overflow-y: auto; z-index: 100;
+  box-shadow: 2px 0 20px rgba(0,0,0,0.15);
+}
+.sidebar::-webkit-scrollbar { width: 4px; }
+.sidebar::-webkit-scrollbar-thumb { background: var(--accent); border-radius: 2px; }
+.sidebar-header {
+  padding: 32px 24px 24px;
+  border-bottom: 1px solid rgba(201,169,110,0.2);
+  text-align: center;
+}
+.sidebar-header .emblem {
+  width: 56px; height: 56px; margin: 0 auto 16px;
+  border: 2px solid var(--accent); border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Noto Serif SC', serif; font-size: 22px; font-weight: 700; color: var(--accent);
+}
+.sidebar-header h1 {
+  font-family: 'Noto Serif SC', serif; font-size: 16px; font-weight: 700;
+  color: #fff; line-height: 1.5; margin-bottom: 6px;
+}
+.sidebar-header .subtitle { font-size: 11px; color: var(--accent-light); letter-spacing: 2px; }
+.nav-menu { padding: 16px 0; }
+.nav-group { margin-bottom: 4px; }
+.nav-group-title {
+  padding: 10px 24px 6px; font-size: 11px; color: var(--accent);
+  letter-spacing: 2px; font-weight: 500; text-transform: uppercase;
+}
+.nav-item {
+  display: flex; align-items: center; padding: 9px 24px 9px 32px;
+  color: rgba(226,232,240,0.75); text-decoration: none; font-size: 13.5px;
+  cursor: pointer; transition: all 0.2s; border-left: 3px solid transparent; gap: 10px;
+}
+.nav-item:hover { color: #fff; background: rgba(255,255,255,0.06); }
+.nav-item.active {
+  color: var(--accent); background: rgba(201,169,110,0.1);
+  border-left-color: var(--accent); font-weight: 500;
+}
+.nav-item .num {
+  font-family: 'Noto Serif SC', serif; font-size: 12px; opacity: 0.6; min-width: 20px;
+}
+.nav-sub { padding-left: 44px; display: none; }
+.nav-group.open .nav-sub { display: block; }
+.nav-sub .nav-item {
+  padding: 6px 24px 6px 16px; font-size: 12.5px; border-left: none;
+}
+.sidebar-footer {
+  padding: 20px 24px; border-top: 1px solid rgba(201,169,110,0.15);
+  font-size: 11px; color: rgba(226,232,240,0.4); text-align: center; line-height: 1.6;
+}
+.main { margin-left: 280px; min-height: 100vh; }
+.content-wrapper { max-width: 960px; margin: 0 auto; padding: 40px 48px 80px; }
+.cover {
+  min-height: 100vh; display: flex; flex-direction: column;
+  justify-content: center; align-items: center; text-align: center;
+  padding: 60px 40px;
+  background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 50%, var(--primary-light) 100%);
+  position: relative; overflow: hidden;
+}
+.cover::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+  background-image:
+    radial-gradient(circle at 20% 30%, rgba(201,169,110,0.08) 0%, transparent 50%),
+    radial-gradient(circle at 80% 70%, rgba(201,169,110,0.06) 0%, transparent 50%);
+}
+.cover-pattern { position: absolute; top: 40px; right: 40px; width: 120px; height: 120px; opacity: 0.15; }
+.cover-content { position: relative; z-index: 1; max-width: 720px; }
+.cover .label {
+  display: inline-block; padding: 6px 20px; border: 1px solid var(--accent);
+  border-radius: 2px; color: var(--accent); font-size: 13px; letter-spacing: 4px; margin-bottom: 32px;
+}
+.cover h2 {
+  font-family: 'Noto Serif SC', serif; font-size: 42px; font-weight: 900;
+  color: #fff; line-height: 1.4; margin-bottom: 20px; letter-spacing: 2px;
+}
+.cover .divider { width: 60px; height: 3px; background: var(--accent); margin: 28px auto; }
+.cover .desc {
+  font-size: 16px; color: rgba(255,255,255,0.75); line-height: 2;
+  margin-bottom: 48px; max-width: 600px; margin-left: auto; margin-right: auto;
+}
+.cover .modules-grid {
+  display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin-bottom: 48px;
+}
+.cover .module-card {
+  background: rgba(255,255,255,0.06); border: 1px solid rgba(201,169,110,0.2);
+  border-radius: 4px; padding: 16px 8px; cursor: pointer; transition: all 0.3s;
+}
+.cover .module-card:hover {
+  background: rgba(201,169,110,0.15); border-color: var(--accent); transform: translateY(-2px);
+}
+.cover .module-card .m-num {
+  font-family: 'Noto Serif SC', serif; font-size: 24px; font-weight: 700; color: var(--accent); margin-bottom: 6px;
+}
+.cover .module-card .m-name { font-size: 12px; color: rgba(255,255,255,0.8); line-height: 1.4; }
+.cover .publisher { font-size: 14px; color: rgba(255,255,255,0.5); letter-spacing: 2px; }
+.page { display: none; }
+.page.active { display: block; animation: fadeIn 0.4s ease; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+.page-header {
+  margin-bottom: 36px; padding-bottom: 24px; border-bottom: 2px solid var(--primary); position: relative;
+}
+.page-header::after {
+  content: ''; position: absolute; bottom: -2px; left: 0; width: 80px; height: 2px; background: var(--accent);
+}
+.page-header .module-tag {
+  display: inline-block; font-family: 'Noto Serif SC', serif; font-size: 13px;
+  color: var(--accent-dark); letter-spacing: 3px; margin-bottom: 8px; font-weight: 600;
+}
+.page-header h2 {
+  font-family: 'Noto Serif SC', serif; font-size: 30px; font-weight: 700; color: var(--primary); line-height: 1.3;
+}
+.page-header .page-desc { margin-top: 12px; font-size: 14px; color: var(--text-secondary); line-height: 1.8; }
+.section { margin-bottom: 40px; }
+.section-title {
+  font-family: 'Noto Serif SC', serif; font-size: 20px; font-weight: 700; color: var(--primary);
+  margin-bottom: 16px; padding-left: 14px; border-left: 4px solid var(--accent); line-height: 1.4;
+}
+.subsection-title {
+  font-size: 16px; font-weight: 600; color: var(--primary-dark);
+  margin: 20px 0 10px; padding-bottom: 6px; border-bottom: 1px dashed var(--border);
+}
+.subsection-title .tag {
+  display: inline-block; background: var(--primary); color: #fff; font-size: 11px;
+  padding: 2px 8px; border-radius: 2px; margin-right: 8px; font-weight: 500;
+}
+.card {
+  background: var(--bg-card); border-radius: 6px; padding: 24px 28px; margin-bottom: 16px;
+  box-shadow: var(--shadow-sm); border: 1px solid var(--border-light); transition: box-shadow 0.2s;
+}
+.card:hover { box-shadow: var(--shadow-md); }
+.card.highlight {
+  border-left: 4px solid var(--accent); background: linear-gradient(135deg, #fffdf8 0%, #fff 100%);
+}
+.card.info {
+  border-left: 4px solid var(--primary-light); background: linear-gradient(135deg, #f0f7ff 0%, #fff 100%);
+}
+.card.warning {
+  border-left: 4px solid #d69e2e; background: linear-gradient(135deg, #fffaf0 0%, #fff 100%);
+}
+.content-list { list-style: none; padding: 0; }
+.content-list li {
+  padding: 8px 0 8px 24px; position: relative; font-size: 14.5px; line-height: 1.8;
+  color: var(--text-secondary); border-bottom: 1px solid var(--border-light);
+}
+.content-list li:last-child { border-bottom: none; }
+.content-list li::before {
+  content: ''; position: absolute; left: 4px; top: 16px; width: 6px; height: 6px;
+  background: var(--accent); border-radius: 50%;
+}
+.content-list li strong { color: var(--primary); font-weight: 600; }
+.law-item {
+  padding: 10px 0 10px 28px; position: relative; font-size: 14px; line-height: 1.7;
+  color: var(--text-secondary); border-bottom: 1px solid var(--border-light);
+}
+.law-item:last-child { border-bottom: none; }
+.law-item .law-num {
+  position: absolute; left: 0; top: 10px; font-family: 'Noto Serif SC', serif;
+  font-size: 12px; color: var(--accent-dark); font-weight: 600; min-width: 22px;
+}
+.law-item .law-name { color: var(--text-primary); font-weight: 500; }
+.law-item .law-ref { color: var(--text-muted); font-size: 13px; }
+.data-table {
+  width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 13.5px;
+  background: var(--bg-card); border-radius: 6px; overflow: hidden; box-shadow: var(--shadow-sm);
+}
+.data-table th {
+  background: var(--primary); color: #fff; padding: 12px 16px; text-align: left;
+  font-weight: 600; font-size: 13px; letter-spacing: 0.5px;
+}
+.data-table td {
+  padding: 11px 16px; border-bottom: 1px solid var(--border-light); color: var(--text-secondary); line-height: 1.6;
+}
+.data-table tr:last-child td { border-bottom: none; }
+.data-table tr:hover td { background: #f7fafc; }
+.case-card {
+  background: var(--bg-card); border-radius: 8px; overflow: hidden; margin-bottom: 20px;
+  box-shadow: var(--shadow-sm); border: 1px solid var(--border-light);
+}
+.case-header {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+  padding: 18px 24px; color: #fff; display: flex; justify-content: space-between; align-items: center;
+}
+.case-header .case-title { font-family: 'Noto Serif SC', serif; font-size: 17px; font-weight: 700; }
+.case-header .case-badge {
+  background: var(--accent); color: var(--primary-dark); font-size: 11px;
+  padding: 4px 12px; border-radius: 2px; font-weight: 600; letter-spacing: 1px;
+}
+.case-body { padding: 20px 24px; }
+.case-body h4 {
+  font-size: 14px; color: var(--primary); margin: 14px 0 8px; font-weight: 600;
+}
+.case-body h4:first-child { margin-top: 0; }
+.case-body p { font-size: 14px; color: var(--text-secondary); line-height: 1.9; margin-bottom: 8px; }
+.county-card {
+  background: var(--bg-card); border-radius: 8px; margin-bottom: 24px;
+  box-shadow: var(--shadow-sm); border: 1px solid var(--border-light); overflow: hidden;
+}
+.county-header {
+  padding: 18px 24px; background: linear-gradient(135deg, #f8f6f1 0%, #fff 100%);
+  border-bottom: 1px solid var(--border-light); display: flex; align-items: center; gap: 14px;
+}
+.county-icon {
+  width: 44px; height: 44px; background: var(--primary); color: var(--accent);
+  border-radius: 6px; display: flex; align-items: center; justify-content: center;
+  font-family: 'Noto Serif SC', serif; font-size: 18px; font-weight: 700; flex-shrink: 0;
+}
+.county-header .county-name { font-family: 'Noto Serif SC', serif; font-size: 18px; font-weight: 700; color: var(--primary); }
+.county-header .county-industry { font-size: 12.5px; color: var(--text-muted); margin-top: 2px; }
+.county-body { padding: 20px 24px; }
+.enterprise-block { margin-top: 16px; padding-top: 16px; border-top: 1px dashed var(--border); }
+.enterprise-block .ent-name {
+  font-size: 15px; font-weight: 600; color: var(--primary-dark); margin-bottom: 10px;
+  display: flex; align-items: center; gap: 8px;
+}
+.enterprise-block .ent-name::before {
+  content: ''; width: 4px; height: 16px; background: var(--accent); border-radius: 2px;
+}
+.ent-section-title {
+  font-size: 13.5px; font-weight: 600; color: var(--primary);
+  margin: 12px 0 6px; padding-left: 10px; border-left: 3px solid var(--primary-light);
+}
+.ent-detail { font-size: 13.5px; color: var(--text-secondary); line-height: 1.85; margin-bottom: 8px; }
+.ent-detail strong { color: var(--primary); font-weight: 600; }
+.risk-list, .suggest-list { list-style: none; padding: 0; margin: 8px 0; }
+.risk-list li, .suggest-list li {
+  padding: 6px 0 6px 20px; position: relative; font-size: 13.5px; color: var(--text-secondary); line-height: 1.8;
+}
+.risk-list li::before {
+  content: '!'; position: absolute; left: 0; top: 7px; width: 14px; height: 14px;
+  background: #d69e2e; color: #fff; font-size: 10px; font-weight: 700;
+  border-radius: 50%; display: flex; align-items: center; justify-content: center;
+}
+.suggest-list li::before {
+  content: ''; position: absolute; left: 2px; top: 13px; width: 8px; height: 2px; background: var(--accent);
+}
+.branch-card {
+  background: var(--bg-card); border-radius: 6px; padding: 18px 22px; margin-bottom: 12px;
+  box-shadow: var(--shadow-sm); border: 1px solid var(--border-light);
+  display: flex; align-items: flex-start; gap: 16px; transition: all 0.2s;
+}
+.branch-card:hover { box-shadow: var(--shadow-md); border-color: var(--accent-light); }
+.branch-icon {
+  width: 40px; height: 40px; background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+  color: var(--accent); border-radius: 6px; display: flex; align-items: center; justify-content: center;
+  font-size: 16px; flex-shrink: 0; font-weight: 700;
+}
+.branch-info { flex: 1; }
+.branch-info .branch-name { font-size: 14.5px; font-weight: 600; color: var(--primary-dark); margin-bottom: 6px; }
+.branch-info .branch-addr {
+  font-size: 13px; color: var(--text-secondary); margin-bottom: 4px;
+  display: flex; align-items: flex-start; gap: 6px;
+}
+.branch-info .branch-tel {
+  font-size: 13px; color: var(--accent-dark); font-weight: 500; display: flex; align-items: center; gap: 6px;
+}
+.branch-info .branch-tel .no-tel { color: var(--text-muted); font-weight: 400; }
+.bureau-card {
+  background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
+  border-radius: 10px; padding: 32px; color: #fff; margin-bottom: 32px;
+  position: relative; overflow: hidden;
+}
+.bureau-card::before {
+  content: ''; position: absolute; top: -30px; right: -30px;
+  width: 160px; height: 160px; border: 2px solid rgba(201,169,110,0.15); border-radius: 50%;
+}
+.bureau-card .bureau-title {
+  font-family: 'Noto Serif SC', serif; font-size: 22px; font-weight: 700;
+  margin-bottom: 20px; color: #fff; position: relative;
+}
+.bureau-contacts {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; position: relative;
+}
+.bureau-contact-item {
+  background: rgba(255,255,255,0.08); border: 1px solid rgba(201,169,110,0.2);
+  border-radius: 6px; padding: 16px;
+}
+.bureau-contact-item .bc-label { font-size: 12px; color: var(--accent-light); margin-bottom: 6px; letter-spacing: 1px; }
+.bureau-contact-item .bc-value { font-size: 14px; color: #fff; font-weight: 500; line-height: 1.6; }
+.bureau-contact-item .bc-tel {
+  font-size: 18px; color: var(--accent); font-weight: 700; font-family: 'Noto Serif SC', serif;
+}
+.bureau-footer {
+  margin-top: 20px; padding-top: 16px; border-top: 1px solid rgba(201,169,110,0.2);
+  font-size: 13px; color: rgba(255,255,255,0.6); position: relative;
+  display: flex; gap: 32px; flex-wrap: wrap;
+}
+.tip-box { padding: 14px 18px; border-radius: 4px; margin: 14px 0; font-size: 13.5px; line-height: 1.8; }
+.tip-box.tip { background: #ebf8ff; border-left: 4px solid #4299e1; color: #2c5282; }
+.tip-box.warn { background: #fffbeb; border-left: 4px solid #f59e0b; color: #92400e; }
+.tip-box.note { background: #f0fff4; border-left: 4px solid #48bb78; color: #276749; }
+.product-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 16px 0; }
+.product-card {
+  background: var(--bg-card); border-radius: 6px; padding: 20px;
+  border: 1px solid var(--border-light); box-shadow: var(--shadow-sm);
+}
+.product-card .pc-title {
+  font-size: 15px; font-weight: 700; color: var(--primary); margin-bottom: 10px;
+  padding-bottom: 8px; border-bottom: 2px solid var(--accent);
+}
+.product-card .pc-desc { font-size: 13px; color: var(--text-secondary); line-height: 1.8; margin-bottom: 8px; }
+.product-card .pc-feature {
+  font-size: 12.5px; color: var(--text-muted); margin-top: 8px; padding-top: 8px; border-top: 1px dashed var(--border);
+}
+.class-badge {
+  display: inline-block; padding: 3px 10px; border-radius: 3px; font-size: 12px; font-weight: 600; margin-right: 6px;
+}
+.class-a { background: #c6f6d5; color: #22543d; }
+.class-b { background: #fefcbf; color: #744210; }
+.class-c { background: #fed7d7; color: #742a2a; }
+.law-chapter {
+  background: var(--bg-card); border-radius: 6px; padding: 18px 24px; margin-bottom: 12px;
+  border: 1px solid var(--border-light); box-shadow: var(--shadow-sm);
+}
+.law-chapter .chapter-num {
+  display: inline-block; font-family: 'Noto Serif SC', serif; font-size: 12px;
+  color: var(--accent-dark); font-weight: 700; margin-bottom: 4px; letter-spacing: 1px;
+}
+.law-chapter .chapter-name {
+  font-size: 15px; font-weight: 600; color: var(--primary); margin-bottom: 8px;
+}
+.law-chapter .chapter-content {
+  font-size: 13.5px; color: var(--text-secondary); line-height: 1.85;
+}
+.law-chapter .chapter-content p { margin-bottom: 4px; }
+.reg-catalog-item {
+  display: flex; align-items: flex-start; gap: 12px; padding: 10px 0;
+  border-bottom: 1px solid var(--border-light);
+}
+.reg-catalog-item:last-child { border-bottom: none; }
+.reg-catalog-item .cat-num {
+  font-family: 'Noto Serif SC', serif; font-size: 14px; font-weight: 700;
+  color: var(--accent-dark); min-width: 24px;
+}
+.reg-catalog-item .cat-name {
+  font-size: 14px; font-weight: 500; color: var(--text-primary); flex: 1;
+}
+.reg-catalog-item .cat-count {
+  font-size: 12px; color: var(--text-muted); background: var(--border-light);
+  padding: 2px 8px; border-radius: 10px; white-space: nowrap;
+}
+.back-top {
+  position: fixed; bottom: 32px; right: 32px; width: 44px; height: 44px;
+  background: var(--primary); color: var(--accent); border: none; border-radius: 50%;
+  cursor: pointer; box-shadow: var(--shadow-md); display: none;
+  align-items: center; justify-content: center; font-size: 18px; z-index: 50; transition: all 0.3s;
+}
+.back-top:hover { background: var(--accent); color: var(--primary-dark); transform: translateY(-2px); }
+.back-top.show { display: flex; }
+.menu-toggle {
+  display: none; position: fixed; top: 16px; left: 16px; z-index: 200;
+  width: 40px; height: 40px; background: var(--primary); color: #fff;
+  border: none; border-radius: 6px; cursor: pointer; font-size: 18px; box-shadow: var(--shadow-md);
+}
+@media (max-width: 900px) {
+  .sidebar { transform: translateX(-100%); transition: transform 0.3s; }
+  .sidebar.open { transform: translateX(0); }
+  .main { margin-left: 0; }
+  .menu-toggle { display: flex; align-items: center; justify-content: center; }
+  .content-wrapper { padding: 24px 20px 60px; }
+  .cover h2 { font-size: 28px; }
+  .cover .modules-grid { grid-template-columns: repeat(2, 1fr); }
+  .bureau-contacts { grid-template-columns: 1fr; }
+  .product-grid { grid-template-columns: 1fr; }
+  .page-header h2 { font-size: 24px; }
+}
+@media print {
+  .sidebar, .menu-toggle, .back-top { display: none !important; }
+  .main { margin-left: 0; }
+  .page { display: block !important; page-break-after: always; }
+}
+</style>
+</head>
+<body>
+
+<button class="menu-toggle" onclick="toggleSidebar()">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+</button>
+
+<nav class="sidebar" id="sidebar">
+  <div class="sidebar-header">
+    <div class="emblem">汇</div>
+    <h1>临夏州涉外企业<br>外汇服务手册</h1>
+    <div class="subtitle">一县一企一策</div>
+  </div>
+  <div class="nav-menu">
+    <div class="nav-group-title">手册导航</div>
+    <a class="nav-item active" onclick="showPage('cover')"><span class="num">首</span>封面首页</a>
+    <div class="nav-group" id="group1">
+      <a class="nav-item" onclick="toggleGroup('group1');showPage('module1')"><span class="num">一</span>外汇政策</a>
+      <div class="nav-sub">
+        <a class="nav-item" onclick="showPage('module1')">外汇管理条例</a>
+        <a class="nav-item" onclick="showPage('module1')">经常项目指引</a>
+        <a class="nav-item" onclick="showPage('module1')">资本项目指引</a>
+        <a class="nav-item" onclick="showPage('module1')">现行法规目录</a>
+      </div>
+    </div>
+    <div class="nav-group" id="group2">
+      <a class="nav-item" onclick="toggleGroup('group2');showPage('module2')"><span class="num">二</span>汇率避险知识</a>
+      <div class="nav-sub">
+        <a class="nav-item" onclick="showPage('module2')">风险中性理念</a>
+        <a class="nav-item" onclick="showPage('module2')">汇率风险来源</a>
+        <a class="nav-item" onclick="showPage('module2')">避险产品概述</a>
+        <a class="nav-item" onclick="showPage('module2')">临夏企业案例</a>
+      </div>
+    </div>
+    <div class="nav-group" id="group3">
+      <a class="nav-item" onclick="toggleGroup('group3');showPage('module3')"><span class="num">三</span>外汇管理实务</a>
+      <div class="nav-sub">
+        <a class="nav-item" onclick="showPage('module3')">货物贸易收支</a>
+        <a class="nav-item" onclick="showPage('module3')">企业报告业务</a>
+        <a class="nav-item" onclick="showPage('module3')">企业分类管理</a>
+        <a class="nav-item" onclick="showPage('module3')">企业名录登记</a>
+      </div>
+    </div>
+    <div class="nav-group" id="group4">
+      <a class="nav-item" onclick="toggleGroup('group4');showPage('module4')"><span class="num">四</span>一县一企一策</a>
+      <div class="nav-sub">
+        <a class="nav-item" onclick="showPage('module4')">五大服务举措</a>
+        <a class="nav-item" onclick="showPage('module4')">八县一市帮扶</a>
+      </div>
+    </div>
+    <a class="nav-item" onclick="showPage('module5')"><span class="num">五</span>网点联系方式</a>
+  </div>
+  <div class="sidebar-footer">
+    国家外汇管理局临夏州分局<br>编制发布 · 2026年
+  </div>
+</nav>
+
+<div class="main">
+
+<!-- ========== 封面页 ========== -->
+<div class="page active" id="cover">
+  <div class="cover">
+    <svg class="cover-pattern" viewBox="0 0 120 120" fill="none">
+      <polygon points="60,5 110,32 110,88 60,115 10,88 10,32" stroke="#c9a96e" stroke-width="1.5"/>
+      <polygon points="60,25 90,42 90,78 60,95 30,78 30,42" stroke="#c9a96e" stroke-width="1"/>
+      <circle cx="60" cy="60" r="12" stroke="#c9a96e" stroke-width="1"/>
+    </svg>
+    <div class="cover-content">
+      <div class="label">FOREIGN EXCHANGE SERVICE MANUAL</div>
+      <h2>临夏州"一县一企一策"<br>涉外企业外汇服务手册</h2>
+      <div class="divider"></div>
+      <p class="desc">
+        全面落实稳外贸稳外资工作部署，立足临夏州肠衣、皮革皮毛、乳制品、特色农产品、轻工纺织等县域特色外贸产业，推行"一县一专班、一企一档案、一策解难题"精准外汇服务模式，助力涉外市场主体熟悉外汇法规、掌握业务实操、树立汇率风险中性理念。
+      </p>
+      <div class="modules-grid">
+        <div class="module-card" onclick="showPage('module1')"><div class="m-num">壹</div><div class="m-name">外汇政策</div></div>
+        <div class="module-card" onclick="showPage('module2')"><div class="m-num">贰</div><div class="m-name">汇率避险</div></div>
+        <div class="module-card" onclick="showPage('module3')"><div class="m-num">叁</div><div class="m-name">管理实务</div></div>
+        <div class="module-card" onclick="showPage('module4')"><div class="m-num">肆</div><div class="m-name">一县一策</div></div>
+        <div class="module-card" onclick="showPage('module5')"><div class="m-num">伍</div><div class="m-name">网点信息</div></div>
+      </div>
+      <div class="publisher">国家外汇管理局临夏州分局 · 编制</div>
+    </div>
+  </div>
+</div>
+
+<!-- ========== 模块一：外汇政策 ========== -->
+<div class="page" id="module1">
+  <div class="content-wrapper">
+    <div class="page-header">
+      <div class="module-tag">MODULE 01</div>
+      <h2>外汇政策法规</h2>
+      <p class="page-desc">本模块严格依据以下四部核心法规文件编制：《中华人民共和国外汇管理条例》《经常项目外汇业务指引（2020年版）》《资本项目外汇业务指引（2024年版）》《现行有效外汇管理主要法规目录（截至2026年6月30日）》。</p>
+    </div>
+
+    <!-- PDF附件下载 -->
+    <div class="section">
+      <h3 class="section-title">政策法规原文附件（PDF）</h3>
+      <div class="card highlight">
+        <p style="font-size:14px;color:var(--text-secondary);line-height:1.9;margin-bottom:12px;">
+          以下四部核心法规文件原文以PDF格式提供，点击链接可下载查阅完整内容：
+        </p>
+        <div class="data-table">
+          <table>
+            <tr><th style="width:55%;">法规文件名称</th><th>下载链接</th></tr>
+            <tr><td>中华人民共和国外汇管理条例</td><td><a href="https://aka.doubaocdn.com/s/LHWOWQLNpw" target="_blank" style="color:var(--primary-light);">下载PDF</a></td></tr>
+            <tr><td>经常项目外汇业务指引（2020年版）</td><td><a href="https://aka.doubaocdn.com/s/Q3f821A0Yd" target="_blank" style="color:var(--primary-light);">下载PDF</a></td></tr>
+            <tr><td>资本项目外汇业务指引（2024年版）</td><td><a href="https://aka.doubaocdn.com/s/tv6vXMdKt7" target="_blank" style="color:var(--primary-light);">下载PDF</a></td></tr>
+            <tr><td>现行有效外汇管理主要法规目录（截至2026年6月30日）</td><td><a href="https://aka.doubaocdn.com/s/FtCaHhWuEf" target="_blank" style="color:var(--primary-light);">下载PDF</a></td></tr>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- 一、外汇管理条例 -->
+    <div class="section">
+      <h3 class="section-title">一、中华人民共和国外汇管理条例</h3>
+      <div class="card highlight">
+        <p style="font-size:14.5px;color:var(--text-primary);line-height:2;">
+          <strong>国务院令第532号</strong>，2008年8月1日国务院第20次常务会议修订通过，自公布之日起施行。<strong>共8章54条</strong>，是我国外汇管理的基本行政法规。
+        </p>
+      </div>
+      <div class="card">
+        <div class="subsection-title">章节目录</div>
+        <ul class="content-list">
+          <li>第一章　总则</li>
+          <li>第二章　经常项目外汇管理</li>
+          <li>第三章　资本项目外汇管理</li>
+          <li>第四章　金融机构外汇业务管理</li>
+          <li>第五章　人民币汇率和外汇市场管理</li>
+          <li>第六章　监督管理</li>
+          <li>第七章　法律责任</li>
+          <li>第八章　附则</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- 二、经常项目外汇业务指引 -->
+    <div class="section">
+      <h3 class="section-title">二、经常项目外汇业务指引（2020年版）</h3>
+      <div class="card highlight">
+        <p style="font-size:14.5px;color:var(--text-primary);line-height:2;">
+          <strong>汇发〔2020〕14号</strong>，国家外汇管理局关于印发《经常项目外汇业务指引（2020年版）》的通知。<strong>共8章189条</strong>，涵盖经常项目全业务领域。
+        </p>
+      </div>
+      <div class="card">
+        <div class="subsection-title">章节目录</div>
+        <ul class="content-list">
+          <li>第一章　货物贸易外汇业务（含名录登记、货物贸易外汇收支、分类管理）</li>
+          <li>第二章　服务贸易外汇业务</li>
+          <li>第三章　个人经常项目外汇业务</li>
+          <li>第四章　外币现钞业务</li>
+          <li>第五章　保险机构经常项目外汇业务</li>
+          <li>第六章　支付机构外汇业务</li>
+          <li>第七章　其他经常项目外汇业务</li>
+          <li>第八章　监测与管理</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- 三、资本项目外汇业务指引 -->
+    <div class="section">
+      <h3 class="section-title">三、资本项目外汇业务指引（2024年版）</h3>
+      <div class="card highlight">
+        <p style="font-size:14.5px;color:var(--text-primary);line-height:2;">
+          <strong>汇发〔2024〕12号</strong>，国家外汇管理局关于印发《资本项目外汇业务指引（2024年版）》的通知。<strong>共3部分</strong>，涵盖外汇局办理业务、银行直接办理业务及格式文本范例。
+        </p>
+      </div>
+      <div class="card">
+        <div class="subsection-title">部分目录</div>
+        <ul class="content-list">
+          <li>第一部分　外汇局办理资本项目外汇业务指引（境内直接投资、境外直接投资、跨境信贷、证券投资管理、非银行金融机构管理、资本项下个人外汇业务）</li>
+          <li>第二部分　银行直接办理资本项目外汇业务指引（境内直接投资、境外直接投资、外债跨境担保和国内外汇贷款、证券投资、综合业务）</li>
+          <li>第三部分　格式文本范例（15类业务申请表及格式文本）</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- 四、现行有效外汇管理主要法规目录 -->
+    <div class="section">
+      <h3 class="section-title">四、现行有效外汇管理主要法规目录</h3>
+      <div class="card highlight">
+        <p style="font-size:14.5px;color:var(--text-primary);line-height:2;">
+          <strong>截至2026年6月30日</strong>，现行有效外汇管理主要法规<strong>共8大类168项</strong>，按业务类别分类汇编。
+        </p>
+      </div>
+      <div class="card">
+        <div class="subsection-title">类别目录</div>
+        <div class="reg-catalog-item"><div class="cat-num">一</div><div class="cat-name">综合</div><div class="cat-count">28项</div></div>
+        <div class="reg-catalog-item"><div class="cat-num">二</div><div class="cat-name">经常项目外汇管理</div><div class="cat-count">9项</div></div>
+        <div class="reg-catalog-item"><div class="cat-num">三</div><div class="cat-name">资本项目外汇管理</div><div class="cat-count">74项</div></div>
+        <div class="reg-catalog-item"><div class="cat-num">四</div><div class="cat-name">金融机构外汇业务监管</div><div class="cat-count">21项</div></div>
+        <div class="reg-catalog-item"><div class="cat-num">五</div><div class="cat-name">人民币汇率与外汇市场</div><div class="cat-count">13项</div></div>
+        <div class="reg-catalog-item"><div class="cat-num">六</div><div class="cat-name">国际收支与外汇统计</div><div class="cat-count">9项</div></div>
+        <div class="reg-catalog-item"><div class="cat-num">七</div><div class="cat-name">外汇检查与法规适用</div><div class="cat-count">13项</div></div>
+        <div class="reg-catalog-item"><div class="cat-num">八</div><div class="cat-name">外汇科技管理</div><div class="cat-count">1项</div></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ========== 模块二：汇率避险知识 ========== -->
+<div class="page" id="module2">
+  <div class="content-wrapper">
+    <div class="page-header">
+      <div class="module-tag">MODULE 02</div>
+      <h2>汇率避险知识与临夏案例</h2>
+      <p class="page-desc">帮助涉外企业树立汇率风险中性理念，认识汇率风险来源，了解主流汇率避险产品，并通过临夏州本土企业实操案例掌握汇率风险管理方法。</p>
+    </div>
+
+    <div class="section">
+      <h3 class="section-title">一、汇率风险中性理念</h3>
+      <div class="card highlight">
+        <div class="subsection-title">核心理念</div>
+        <p style="font-size:15px;color:var(--text-primary);line-height:2;margin-bottom:12px;">
+          <strong>汇率风险中性</strong>，是指企业把汇率波动纳入日常的财务决策，聚焦主业，尽可能降低汇率波动对主营业务以及企业财务的负面影响，实现提升经营可预测性以及管理投资风险等主营业务目标。
+        </p>
+        <p style="font-size:15px;color:var(--text-primary);line-height:2;">
+          汇率风险管理的核心是<strong style="color:var(--accent-dark);">"锁定"而非"博弈"</strong>。企业应树立汇率风险中性理念，将汇率套期保值视为防范财务风险的工具，而非追求盈利的手段。套期保值业务应以正常生产经营为基础，锁定未来交易成本或收益，实现资产保值。
+        </p>
+      </div>
+      <div class="product-grid">
+        <div class="product-card"><div class="pc-title">理念要点一</div><div class="pc-desc">经营利润来源于产品生产销售，不靠汇率波动赚钱。企业应聚焦主营业务，不将汇率投机作为利润来源。</div></div>
+        <div class="product-card"><div class="pc-title">理念要点二</div><div class="pc-desc">建立内部汇率风险管理制度，设定合理套保比例、成本红线，明确汇率风险管理的决策流程和权限。</div></div>
+        <div class="product-card"><div class="pc-title">理念要点三</div><div class="pc-desc">坚持常态化、均衡开展避险操作，避免集中时点投机操作，不赌汇率单边涨跌。</div></div>
+        <div class="product-card"><div class="pc-title">理念要点四</div><div class="pc-desc">套期保值是风险防控工具，不是博取汇兑收益手段。立足真实进出口背景，以锁定成本、保障主业利润为目标。</div></div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h3 class="section-title">二、汇率风险来源</h3>
+      <div class="card info">
+        <p style="font-size:14.5px;color:var(--text-secondary);line-height:1.9;margin-bottom:12px;">
+          企业在国际经济、贸易、金融活动中，会产生以外币计价的收付款项、资产或负债，因此汇率变动可能给以本币记账的企业带来意外损失，这就是通常所称的<strong>汇率风险</strong>。
+        </p>
+      </div>
+      <div class="product-grid">
+        <div class="product-card" style="border-top:3px solid var(--primary);">
+          <div class="pc-title">交易风险 <span class="class-badge class-b">最常见</span></div>
+          <div class="pc-desc">企业以外币计价的合约现金流的本国货币价值，可能会因汇率变化而产生变动。签订外销合同与实际收汇/付汇存在时间差，结算币种汇率波动直接改变本币营收、采购成本。</div>
+          <div class="pc-feature">临夏出口企业多为肠衣、皮革、农产品，订单账期普遍1-3个月，交易风险最为突出。</div>
+        </div>
+        <div class="product-card" style="border-top:3px solid var(--accent);">
+          <div class="pc-title">会计风险（折算风险）</div>
+          <div class="pc-desc">又称换算风险。每个会计年度结算时，企业需编制合并财务报表，如果一家企业有境外子公司，就会承受会计风险。会计期末外币资产、负债折算人民币，账面形成汇兑损益。</div>
+          <div class="pc-feature">影响企业财务报表表现，但不直接影响实际现金流。</div>
+        </div>
+        <div class="product-card" style="border-top:3px solid #48bb78;grid-column:1/-1;">
+          <div class="pc-title">经济风险（经营风险）</div>
+          <div class="pc-desc">又称经营风险。汇率波动对企业的产品竞争力、盈利能力、偿债能力、跨境并购战略决策等造成的中长期影响。中长期汇率波动影响企业产品海外市场价格竞争力、订单规模，改变企业长期盈利能力。</div>
+          <div class="pc-feature">影响最为深远，需要企业从战略层面进行应对。</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h3 class="section-title">三、汇率避险产品概述</h3>
+      <div class="card">
+        <p style="font-size:14.5px;color:var(--text-secondary);line-height:1.9;">
+          作为企业汇率风险管理的主要工具，我国外汇衍生品市场已基本具备国际成熟产品，形成了<strong>远期结售汇、外汇掉期、货币掉期和期权及其组合</strong>等多品种的基础产品体系。
+        </p>
+      </div>
+      <div class="card highlight">
+        <div class="subsection-title"><span class="tag">产品一</span>远期结售汇 <span class="class-badge class-a">最基础</span></div>
+        <p style="font-size:14px;color:var(--text-secondary);line-height:1.9;margin-bottom:12px;">
+          银行与企业约定在未来某一日期或某一时间段（期限大于两个工作日）以约定价格、金额进行人民币与外币的兑换交易。其中<strong>远期结汇</strong>是指企业将外汇卖给银行，<strong>远期售汇</strong>是指企业向银行购买外汇。
+        </p>
+        <div class="data-table">
+          <table>
+            <tr><th style="width:30%;">类型</th><th>功能特点</th><th>适用场景</th></tr>
+            <tr><td><strong>全额交割远期</strong></td><td>最基础、最成熟的外汇衍生品，结构简单，易于理解，市场接受度最高。锁定未来结售汇交割汇率，对冲汇率波动风险。</td><td>未来存在结售汇需求的各类业务场景，应用范围较广。</td></tr>
+            <tr><td><strong>差额交割远期</strong></td><td>不实际收付人民币和外汇本金，根据约定远期汇率和到期定盘汇率计算轧差损益，以人民币交割。</td><td>因跨境交易产生外汇风险敞口但实际交易不涉及外汇收支，以及境内机构合并境外子公司财务报表等场景。</td></tr>
+          </table>
+        </div>
+      </div>
+      <div class="card">
+        <div class="subsection-title"><span class="tag">产品二</span>人民币外汇掉期</div>
+        <div class="data-table">
+          <table>
+            <tr><th style="width:30%;">类型</th><th>产品说明</th><th>功能特点</th></tr>
+            <tr><td><strong>外汇掉期</strong></td><td>约定在一前一后两个不同交割日期，以不同汇率进行金额相同、方向相反的两次本外币交换。</td><td>一次性锁定外币资金收付在期初和期末的兑换汇率，便利企业灵活调剂本外币资金，满足流动性管理需要。</td></tr>
+            <tr><td><strong>货币掉期</strong></td><td>约定在一前一后两个不同交割日期，以相同汇率进行金额相同、方向相反的两次本外币本金交换，存续期间以约定利率交换利息。</td><td>同时规避利率与汇率波动风险；将外币负债的汇兑损益转换为利息费用；发挥不同币种贷款优势，降低融资成本。</td></tr>
+          </table>
+        </div>
+      </div>
+      <div class="card">
+        <div class="subsection-title"><span class="tag">产品三</span>人民币外汇期权</div>
+        <p style="font-size:14px;color:var(--text-secondary);line-height:1.9;margin-bottom:12px;">
+          银行与企业约定，期权买方在期初支付一定的期权费后，获得一项未来按约定汇率买卖外汇的权利。按交易方向可分为买入期权和卖出期权。
+        </p>
+        <div class="product-grid">
+          <div class="product-card"><div class="pc-title">买入外汇期权</div><div class="pc-desc">企业支付期权费，获得在未来按约定日期、汇率、数量进行结售汇交易的权利。</div><div class="pc-feature">汇率不利时行权规避风险；汇率有利时可选择不行权，具有灵活性；需支付期权费增加套保成本。适合风险偏好较低、有一定衍生品交易经验的企业。</div></div>
+          <div class="product-card"><div class="pc-title">卖出外汇期权</div><div class="pc-desc">企业收取期权费，有义务在未来按约定日期、汇率、数量进行结售汇交易。</div><div class="pc-feature">收到期权费有利于降低套保成本；但当汇率变动有利时银行行权，企业必须按约定价格交易，失去灵活选择空间。适合积累较多交易经验的企业。</div></div>
+        </div>
+      </div>
+      <div class="card warning">
+        <div class="subsection-title"><span class="tag">临夏特色</span>保证金保函替代现金保证金模式</div>
+        <p style="font-size:14.5px;color:var(--text-secondary);line-height:1.9;">
+          中小外贸企业办理远期业务，传统模式需要缴纳一定比例现金保证金，挤占流动资金。依托<strong>甘肃金控临夏融资担保有限公司</strong>，出具<strong>远期结售汇保证金保函</strong>替代现金保证金，企业只支付担保费，释放流动资金，解决中小微企业"想避险但资金被占用"痛点。
+        </p>
+        <div class="tip-box note" style="margin-top:12px;"><strong>甘肃省首笔：</strong>该模式已在临夏州成功落地，为全州中小出口企业提供可复制的低成本避险新路径。</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h3 class="section-title">四、临夏州企业汇率风险管理实操案例</h3>
+      <div class="case-card">
+        <div class="case-header"><div class="case-title">案例一：临夏主慈肠衣进出口有限公司</div><div class="case-badge">全州首办户</div></div>
+        <div class="case-body">
+          <h4>企业概况</h4>
+          <p>企业主营肠衣出口欧盟，主要结算币种美元，是临夏本地肠衣加工与进出口贸易的专业化农副加工企业，主打盐渍羊肠衣产品，长期依托临夏本地牛羊养殖屠宰产业基础开展生产经营。</p>
+          <h4>风险背景</h4>
+          <p>受人民币双向波动影响，企业收汇阶段容易产生汇兑损失。订单账期与实际收汇存在时间差，汇率波动直接侵蚀出口利润。</p>
+          <h4>避险操作</h4>
+          <p>在临夏州分局一对一政策辅导、中国银行临夏分行对接服务下，企业办理<strong>远期结汇业务26.25万美元</strong>，实现临夏州外贸企业汇率避险"首办户"零突破。</p>
+          <h4>成效</h4>
+          <p>企业通过远期锁定出口结汇汇率，把经营重心放在生产接单，避免汇率波动吞噬出口利润，树立风险中性经营意识，为全州同行业企业起到示范带动作用。</p>
+        </div>
+      </div>
+      <div class="case-card">
+        <div class="case-header"><div class="case-title">案例二：甘肃省首笔担保模式远期结汇</div><div class="case-badge">全省首创</div></div>
+        <div class="case-body">
+          <h4>企业概况</h4>
+          <p>临夏某农产品出口企业，产品出口意大利等欧盟国家，结算币种欧元。企业流动资金紧张，缴纳远期保证金压力大。</p>
+          <h4>创新模式</h4>
+          <p>在国家外汇管理局临夏州分局协调推动下，<strong>甘肃金控临夏融资担保有限公司</strong>出具保证金保函，<strong>中国银行临夏分行</strong>落地<strong>11.2万欧元远期结汇</strong>业务，以保函替代现金保证金。</p>
+          <h4>模式优势</h4>
+          <p>该笔为<strong>甘肃省首笔保证金保函模式远期结汇业务</strong>。企业无需大额现金冻结，成功锁定欧元结汇价格，规避欧元贬值带来的汇兑亏损，大幅释放企业流动资金。</p>
+          <h4>推广价值</h4>
+          <p>探索出适合临夏中小外贸企业低成本避险新路径，具备全州复制推广价值，为解决中小微企业"想避险但资金被占用"痛点提供了可行方案。</p>
+        </div>
+      </div>
+      <div class="card info">
+        <div class="subsection-title">企业汇率避险实操工作建议</div>
+        <ul class="content-list">
+          <li>梳理未来<strong>3-12个月</strong>外币收、付汇敞口，建立敞口台账</li>
+          <li>建立内部汇率风险管理制度，确定合理套期保值比例</li>
+          <li>主动对接开户行国际业务部，了解远期、期权等避险产品</li>
+          <li>积极对接用好政府担保增信政策，降低避险资金占用</li>
+          <li>定期研判汇率形势，分散办理避险业务，不单边押注汇率涨跌</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ========== 模块三：外汇管理实务 ========== -->
+<div class="page" id="module3">
+  <div class="content-wrapper">
+    <div class="page-header">
+      <div class="module-tag">MODULE 03</div>
+      <h2>外汇管理实务操作指引</h2>
+      <p class="page-desc">面向临夏州涉外企业，详细梳理货物贸易外汇收支、企业报告业务、企业分类管理、企业名录登记等高频实务操作，帮助企业规范办理外汇业务。</p>
+    </div>
+
+    <div class="section">
+      <h3 class="section-title">一、货物贸易外汇收支</h3>
+      <div class="card">
+        <div class="subsection-title"><span class="tag">收支范围</span>货物贸易外汇收支涵盖</div>
+        <ul class="content-list">
+          <li>从境外、境内海关特殊监管区域收回的<strong>出口货款</strong>，向境外、境内海关特殊监管区域支付的<strong>进口货款</strong></li>
+          <li>从离岸账户、境外机构在境内账户收回的出口货款，向离岸账户、境外机构在境内账户支付的进口货款</li>
+          <li><strong>深加工结转</strong>项下境内收付款</li>
+          <li><strong>离岸转手买卖</strong>项下收付款</li>
+          <li>其他与货物贸易相关的收付款</li>
+        </ul>
+      </div>
+      <div class="card highlight">
+        <div class="subsection-title"><span class="tag">收支原则</span>三项核心原则</div>
+        <ul class="content-list">
+          <li><strong>真实合法原则：</strong>货物贸易外汇收支应具有真实、合法的交易基础，企业不得虚构贸易背景办理外汇收支业务</li>
+          <li><strong>及时足额原则：</strong>企业出口后应按合同约定及时、足额收回货款；进口后应按合同约定及时、足额支付货款</li>
+          <li><strong>谁出口谁收汇、谁进口谁付汇：</strong>代理进口、出口业务原则上应由代理方付汇、收汇，外汇管理法规另有规定的除外</li>
+        </ul>
+      </div>
+      <div class="tip-box warn">
+        <strong>重要提示：</strong>A类企业享受单证简化便利，银行按展业原则审核交易真实性；企业应当留存进出口合同、发票、报关单等交易资料，<strong>留存期限不少于5年</strong>。超180天退汇、B/C类企业超额度收付汇，需要先到外汇局办理贸易外汇业务登记表，凭登记表去银行办理。
+      </div>
+    </div>
+
+    <div class="section">
+      <h3 class="section-title">二、企业报告业务</h3>
+      <div class="card info">
+        <p style="font-size:14.5px;color:var(--text-secondary);line-height:1.9;">
+          符合下列情况之一的业务，企业应在货物进出口或收付汇业务实际发生之日起<strong style="color:var(--primary);">30天内</strong>，通过<strong>国家外汇管理局数字外管平台（ASOne）</strong>线上提交对应预计收付汇或进出口日期等信息。
+        </p>
+      </div>
+      <div class="card">
+        <div class="data-table">
+          <table>
+            <tr><th style="width:8%;">序号</th><th style="width:35%;">报告事项</th><th>具体要求</th></tr>
+            <tr><td>1</td><td><strong>预收货款、预付货款</strong></td><td>30天以上（不含）的预收货款、预付货款</td></tr>
+            <tr><td>2</td><td><strong>延期收款、延期付款</strong></td><td>90天以上（不含）的延期收款、延期付款</td></tr>
+            <tr><td>3</td><td><strong>进口贸易融资</strong></td><td>90天以上（不含）的远期信用证（含展期）、海外代付等进口贸易融资</td></tr>
+            <tr><td>4</td><td><strong>B、C类企业报告</strong></td><td>B、C类企业在分类监管有效期内发生的预收货款、预付货款，以及30天以上（不含）的延期收款、延期付款</td></tr>
+            <tr><td>5</td><td><strong>离岸转手买卖</strong></td><td>同一笔离岸转手买卖收支日期间隔超过90天（不含）且先收后支项下收汇金额或先支后收项下付汇金额超过等值50万美元（不含）的业务</td></tr>
+            <tr><td>6</td><td><strong>其他应报告事项</strong></td><td>外汇局规定的其他应报告事项</td></tr>
+          </table>
+        </div>
+      </div>
+      <div class="tip-box warn">
+        <strong>风险提示：</strong>超过30天线上无法报告，企业需要向临夏州分局申请<strong>现场报告</strong>。未按规定履行报告义务，企业将会被列为重点监测对象，可能被降级为B类企业，影响后续A类分类等级和业务办理便利度。
+      </div>
+    </div>
+
+    <div class="section">
+      <h3 class="section-title">三、企业分类管理</h3>
+      <div class="card">
+        <p style="font-size:14.5px;color:var(--text-secondary);line-height:1.9;margin-bottom:16px;">
+          外汇局根据企业遵守外汇管理规定等情况，将企业分为<strong>A、B、C三类</strong>，实施分类管理。分类监管有效期<strong>12个月</strong>，到期进行考核评估，可升级、降级。
+        </p>
+        <div class="product-grid">
+          <div class="product-card" style="border-top:3px solid #48bb78;"><div class="pc-title"><span class="class-badge class-a">A类</span> 便利化管理</div><div class="pc-desc">适用便利化的管理措施，单证简化，大部分业务银行直接办理。是企业的"信用通行证"。</div></div>
+          <div class="product-card" style="border-top:3px solid #d69e2e;"><div class="pc-title"><span class="class-badge class-b">B类</span> 审慎监管</div><div class="pc-desc">在单证审核、业务类型及办理程序、结算方式等方面实施审慎监管，实行收付汇额度管控。</div></div>
+          <div class="product-card" style="border-top:3px solid #e53e3e;grid-column:1/-1;"><div class="pc-title"><span class="class-badge class-c">C类</span> 严格管控</div><div class="pc-desc">全部货物贸易外汇收支业务，必须事前到外汇局逐笔登记，银行凭《登记表》办理。限制远期信用证、离岸转手买卖等业务。</div></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="subsection-title"><span class="tag">降级标准</span>B类企业分类标准</div>
+        <ul class="content-list">
+          <li>外汇局核查或风险提示时，对相关交易<strong>无合理解释</strong></li>
+          <li><strong>未按规定履行报告义务</strong></li>
+          <li>未按规定办理货物贸易外汇业务登记</li>
+          <li>外汇局核查或风险提示时，未按规定的时间和方式向外汇局报告或提供资料</li>
+          <li>被外汇局与国家相关主管部门实施<strong>联合监管</strong>的</li>
+          <li>近两年因违规被外汇局注销名录后，重新列入名录且对前期核查业务无合理解释的</li>
+        </ul>
+      </div>
+      <div class="card warning">
+        <div class="subsection-title"><span class="tag">降级标准</span>C类企业分类标准</div>
+        <ul class="content-list">
+          <li>近12个月受到外汇局处罚且<strong>情节严重</strong>的</li>
+          <li><strong>阻挠或拒不接受</strong>外汇局核查，或向外汇局提供虚假资料</li>
+          <li>B类企业在分类监管有效期届满经综合评估，相关情况仍符合列入B类企业标准的</li>
+          <li>被外汇局与国家相关主管部门实施<strong>联合惩戒</strong>的</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="subsection-title"><span class="tag">B类要求</span>B类企业业务办理要求</div>
+        <ul class="content-list">
+          <li>银行办理收汇、付汇、开证等业务时，应进行<strong>电子数据核查</strong>，通过货贸系统扣减对应可收付汇额度</li>
+          <li>超过可收付汇额度的业务，应到外汇局办理<strong>货物贸易外汇业务登记手续</strong></li>
+          <li>预收货款、预付货款以及30天以上延期收款、延期付款，企业应按规定报送信息</li>
+          <li>原则上<strong>不得办理90天以上延期付款业务</strong>，不得签订包含90天以上收汇条款的出口合同</li>
+          <li><strong>不得办理离岸转手买卖</strong>外汇收支业务</li>
+        </ul>
+      </div>
+      <div class="card warning">
+        <div class="subsection-title"><span class="tag">C类要求</span>C类企业业务办理要求</div>
+        <ul class="content-list">
+          <li>企业需<strong>事前逐笔</strong>到所在地外汇局办理登记手续，银行凭《登记表》办理</li>
+          <li>原则上不得办理90天以上远期信用证、海外代付等进口贸易融资业务</li>
+          <li>不得办理90天以上延期付款、托收业务，不得签订包含90天以上收汇条款的出口合同</li>
+          <li><strong>不得办理离岸转手买卖</strong>外汇收支业务</li>
+          <li>已开办出口收入存放境外业务的，应于列入之日起<strong>30日内调回</strong>境外账户资金余额</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="section">
+      <h3 class="section-title">四、企业名录登记</h3>
+      <div class="card highlight">
+        <div class="subsection-title"><span class="tag">首笔登记</span>名录登记办理</div>
+        <ul class="content-list">
+          <li><strong>办理时机：</strong>开展货物贸易外汇收支业务的企业，应当于办理<strong>首笔收支前</strong>办理名录登记</li>
+          <li><strong>办理渠道：</strong>直接在<strong>境内银行</strong>办理，无需跑外汇局。可通过线上或线下方式向银行提交《贸易外汇收支企业名录申请表》</li>
+          <li><strong>办理流程：</strong>银行根据企业提交的申请表，通过国家外汇管理局数字外管平台（ASOne）银行端填报企业名录信息</li>
+          <li><strong>账号发放：</strong>填报完成后银行告知企业该平台互联网端<strong>账号及初始密码</strong>，企业可通过该平台查询名录登记办理结果</li>
+          <li><strong>便利政策：</strong>小微跨境电商企业年度收付汇小于等值<strong>20万美元</strong>，可免于名录登记</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="subsection-title"><span class="tag">信息变更</span>名录变更办理</div>
+        <ul class="content-list">
+          <li>名录内企业的<strong>企业名称、统一社会信用代码、法定代表人、联系方式、注册地址</strong>发生变更的</li>
+          <li>企业应在变更事项发生之日起<strong>30日内</strong>，凭列明变更事项的说明材料</li>
+          <li>通过线上或线下方式在<strong>境内银行</strong>办理名录信息变更</li>
+        </ul>
+      </div>
+      <div class="card info">
+        <div class="subsection-title"><span class="tag">高频问答</span>实务常见问题</div>
+        <div class="data-table">
+          <table>
+            <tr><th style="width:40%;">问题</th><th>解答</th></tr>
+            <tr><td>名录登记后多久可以收付汇？</td><td>银行完成名录登记<strong>实时生效</strong>，即可办理货物贸易收付汇业务。</td></tr>
+            <tr><td>数字外管平台密码遗忘怎么办？</td><td>联系<strong>开户银行</strong>重置账号密码。</td></tr>
+            <tr><td>收汇后长期无法出口如何处理？</td><td>及时在系统做延期、调整报告，必要时办理<strong>退汇业务</strong>。</td></tr>
+            <tr><td>企业停止外贸业务后名录如何处理？</td><td>连续两年无货物贸易收付汇，可向银行申请<strong>名录注销</strong>。</td></tr>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ========== 模块四：一县一企一策 ========== -->
+<div class="page" id="module4">
+  <div class="content-wrapper">
+    <div class="page-header">
+      <div class="module-tag">MODULE 04</div>
+      <h2>"一县一企一策"精准外汇服务</h2>
+      <p class="page-desc">立足临夏州"一县一特色外贸产业"格局，构建外汇局+商务部门+外汇银行+涉外企业四方联动机制，落实"一县建立外汇服务专班，一企建立服务档案，一策破解企业堵点难题"。</p>
+    </div>
+
+    <!-- 五大服务举措 -->
+    <div class="section">
+      <h3 class="section-title">一、五大服务举措</h3>
+
+      <div class="card highlight">
+        <div class="subsection-title"><span class="tag">举措一</span>上门精准辅导</div>
+        <p style="font-size:14.5px;color:var(--text-secondary);line-height:1.9;">
+          由国家外汇管理局临夏州分局牵头，联合中国银行、工商银行、农业银行、建设银行等外汇经办银行组建州县联动外汇服务专班，深入各县开展入企实地走访，推动外汇政策送上门、服务送进企。面向皮革皮毛、乳制品、肠衣、特色农产品、轻工服饰等重点外贸企业，开展汇率风险中性理念专题宣讲，现场问诊企业贸易信贷报告、跨境收支结算、汇率避险、政策享受等业务堵点痛点，面对面答疑解惑，实地收集企业经营诉求与业务难题，建立问题收集台账，推动政策直达市场主体，打通外汇惠企政策落地"最后一公里"。
+        </p>
+      </div>
+
+      <div class="card info">
+        <div class="subsection-title"><span class="tag">举措二</span>汇率避险首办户培育行动</div>
+        <p style="font-size:14.5px;color:var(--text-secondary);line-height:1.9;">
+          逐县摸排有外币敞口但尚未办理远期结售汇企业，推送远期结售汇、保函增信避险方案，降低中小微企业办理门槛，实现"培育一户、落地一户"。重点推广甘肃金控临夏融资担保有限公司保证金保函替代现金保证金模式，解决企业"想避险但资金被占用"痛点。
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="subsection-title"><span class="tag">举措三</span>线上+线下培训服务</div>
+        <p style="font-size:14.5px;color:var(--text-secondary);line-height:1.9;">
+          定期举办临夏州涉外企业外汇业务培训班，培训内容涵盖名录登记、贸易信贷报告、国际收支申报、汇率避险产品实操等。建立临夏州涉外企业微信服务群，实时答疑解惑，推送最新外汇政策解读和业务操作指引。
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="subsection-title"><span class="tag">举措四</span>便利化政策直达快享</div>
+        <p style="font-size:14.5px;color:var(--text-secondary);line-height:1.9;">
+          指导符合条件企业申报<strong>优质企业贸易外汇收支便利化试点</strong>，享受单证简化、优先办理等便利措施。推广资本项目数字化业务，指导企业通过线上渠道办理资本金结汇、外债登记等业务，减少企业跑腿成本。推动跨境金融服务平台应用场景落地，提升企业融资效率。
+        </p>
+      </div>
+
+      <div class="card warning">
+        <div class="subsection-title"><span class="tag">举措五</span>问题闭环响应机制</div>
+        <p style="font-size:14.5px;color:var(--text-secondary);line-height:1.9;">
+          企业外汇业务遇到的困难和堵点，执行"收集、转办、处置、回访"闭环处理流程。针对单个企业困难，制定"一企一策"针对性解决方案，明确责任人和办理时限，确保企业问题件件有回音、事事有着落。加强外汇局、商务局、外汇指定银行沟通联动，联合开展企业走访、政策宣讲，形成服务合力。
+        </p>
+      </div>
+    </div>
+
+    <!-- 八县一市帮扶详情 -->
+    <div class="section">
+      <h3 class="section-title">二、七县一市"一县一企一策"</h3>
+
+      <!-- 临夏市 -->
+      <div class="county-card">
+        <div class="county-header">
+          <div class="county-icon">市</div>
+          <div><div class="county-name">临夏市</div><div class="county-industry">肠衣制品 · 清真食品 · 鲜切花卉</div></div>
+        </div>
+        <div class="county-body">
+          <div class="ent-section-title">县域涉外经济发展现状</div>
+            <div class="ent-detail">
+              临夏市涉外经济聚焦鲜切花卉、清真食品、肠衣制品等特色产品出口，依托市中心区域商贸集散优势和民族特需用品产业基础，是全州对外开放的核心枢纽，特色产品外销优势较为突出、外贸业态持续丰富。当前外贸发展以传统线下贸易为主，鲜切玫瑰、清真肉制品、肠衣、酪蛋白等产品为主力出口品类，出口市场集中在中亚、俄罗斯、中东、东南亚等"一带一路"沿线地区，外贸体量稳步增长、外销渠道持续拓宽。但受制于跨境冷链物流运力有限、生鲜花卉出口保鲜损耗较高、外贸专业人才紧缺、自主品牌国际辨识度不足等因素，产业增值空间有限，多数外贸企业以初级加工品出口为主、精深加工占比偏低，外贸主体整体规模偏小、龙头带动较为有限，对外开放的深度和广度不足。
+            </div>
+          <div class="enterprise-block">
+            <div class="ent-name">临夏主慈肠衣进出口有限公司</div>
+
+            <div class="ent-section-title">涉外业务概况</div>
+            <div class="ent-detail">
+              成立于2011年7月，注册地位于临夏市枹罕镇石头洼村，是临夏本地肠衣加工与进出口贸易的专业化农副加工企业。企业核心经营范围涵盖清真牛羊肉收购加工、盐渍羊肠衣初加工、生物制品配套加工及进出口销售，是临夏牛羊副产品资源化利用、特色清真外贸的重点小微骨干企业。依托临夏州"一带一路"民族特需用品产业定位和清真商贸传统，企业聚焦肠衣这一牛羊屠宰核心副产品，形成"本地收购—初加工腌制—外销及出口"的基础经营模式，主打盐渍羊肠衣产品，适配国内外肉制品、灌肠加工市场需求。
+            </div>
+
+            <div class="ent-section-title">风险困难</div>
+            <ul class="risk-list">
+              <li>配套与产能短板突出，转型升级滞后。受制于企业体量和县域产业配套，企业未配置现代化标准化生产线，生产自动化、规范化程度不高，分拣、质检、仓储冷链设施相对简易，产品品质标准化、稳定性不足。市场拓展方式传统，主要依赖线下老客户渠道接单，缺少线上外销渠道，海外市场开拓力度不足。</li>
+              <li>行业竞争压力持续加大。国内西北肠衣加工行业同质化竞争激烈，周边多地同类小微企业密集，初级盐渍肠衣产品可替代性强、市场议价空间有限。行业环保、食品安全生产标准持续收紧，小微企业在环保技改、安全生产规范、产品质检认证等方面投入能力不足，长期面临合规升级、成本上涨、利润压缩的多重经营压力。</li>
+              <li>涉外专业人才支撑不足，外贸拓展能力受限。受县域区位条件、企业体量及薪酬水平制约，企业难以引进和稳定留住精通外语、国际贸易规则、跨境运营及出口合规的外汇专业人才，现有外贸业务多由内部人员兼顾，专业能力薄弱。</li>
+            </ul>
+
+            <div class="ent-section-title">对策建议</div>
+            <ul class="suggest-list">
+              <li>补齐产能配套短板，拓展多元化市场渠道。立足企业现有体量分步实施产线规范化升级，优先完善分拣、质检、仓储冷链等关键环节设施，提升生产标准化程度。在巩固线下老客户渠道的基础上，主动对接外贸综合服务企业、跨境电商平台开辟线上外销路径，加大海外市场开拓力度。</li>
+              <li>破解同质化竞争，缓解合规成本压力。聚焦主业提升产品品质与供给适配性，打造差异化竞争优势，增强市场议价能力。主动对标行业监管要求，多措并举降低合规改造成本，优化内部运营管理、减少生产损耗，对冲成本上涨压力。</li>
+              <li>强化外贸人才培育引留，夯实涉外业务支撑能力。坚持内部提能与外部补位相结合，依托外汇管理部门、商务部门及行业专业资源开展外贸规则、出口合规、跨境运营专项培训。主动对接外贸综合服务机构弥补专业力量不足。</li>
+              <li>已成功办理全州首笔远期结汇26.25万美元，树立汇率风险中性理念，发挥示范带动作用，带动同行业企业办理汇率避险。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- 广河县 -->
+      <div class="county-card">
+        <div class="county-header">
+          <div class="county-icon">广</div>
+          <div><div class="county-name">广河县</div><div class="county-industry">皮革皮毛 · 清真农牧食品</div></div>
+        </div>
+        <div class="county-body">
+          <div class="ent-section-title">县域涉外经济发展现状</div>
+            <div class="ent-detail">
+              广河县涉外经济以皮革皮毛、清真农牧食品产业为主导，依托古茶马互市商贸底蕴与省级开发区产业集聚基础，外贸实现从代理出口向自营出口的历史性突破，特色半成品及清真加工产品逐步开拓"一带一路"沿线市场，但仍存在明显短板弱项，出口产品以蓝湿革等初级半成品为主，高附加值成品占比不高，自主国际知名品牌培育不足，外贸产业链整体附加值有待进一步提升。此外，辖区涉外市场主体呈现"有资质企业数量不少、实际开展自营出口主体偏少"的格局，外贸产业结构较为单一，清真食品、建材等产业出口尚处起步阶段，产业多元化发展水平偏低，叠加跨境物流不便、涉外专业人才短缺等现实制约，制约了全县涉外经济高质量发展。
+            </div>
+          <div class="enterprise-block">
+            <div class="ent-name">广河县国富皮革有限公司</div>
+
+            <div class="ent-section-title">涉外业务概况</div>
+            <div class="ent-detail">
+              成立于2018年，2021年9月建成投产，占地115亩，总投资3.5亿元，配备年产150万张牛皮成品革、1500万张羊皮成品革的先进生产线，日产能稳定在140吨，是一家集皮革加工、研发、销售与进出口贸易于一体的综合性制革龙头企业。近年来加大科技研发投入，拥有十项技术专利，获评"国家高新技术企业"、临夏州绿色制造示范企业。产品通过多项国际质量认证，与四川大学共建制革清洁技术联合实验室，国家重点研发计划项目"皮革关键酶制剂与生物技术及应用示范"顺利落地车间，实现牦牛皮脱毛过程零污染。
+            </div>
+
+            <div class="ent-section-title">风险困难</div>
+            <ul class="risk-list">
+              <li>国际市场波动与贸易壁垒叠加，海外经营外部环境复杂。当前全球地缘局势、消费市场格局持续变化，绿色贸易壁垒、技术性贸易措施不断升级。部分海外市场出台严苛的皮革化学品限制、动物源制品检疫、环保碳足迹等准入要求。全球主要经济体消费复苏节奏不稳，海外市场对皮革原料、皮革成品的需求存在周期性波动，国际原材料、海运费、汇率波动带来成本不确定性。</li>
+              <li>产业链配套不完善，本地产业协同能力不足。广河县本地皮革全产业链配套基础偏弱，上游优质生皮原料供给稳定性不足，高性能鞣制化工辅料、高端皮革助剂、高端包装等配套本地供给能力有限；下游皮革精深加工、品牌化成品制造环节发展不足，上下游企业联动协作机制不够健全。</li>
+              <li>产品附加值偏低，市场竞争力不足。出口以初级皮革、半成品革为主，高附加值成品占比不高。企业在高端鞣制工艺、新型环保皮革技术、产品设计研发方面投入有限，缺少自主国际知名品牌，出口多以贴牌、原料供货模式为主，在国际产业链中处于低端环节，缺乏核心技术与品牌带来的议价能力。</li>
+            </ul>
+
+            <div class="ent-section-title">对策建议</div>
+            <ul class="suggest-list">
+              <li>积极应对市场风险壁垒，提升抗风险能力。持续关注各国皮革行业检疫、环保、碳足迹等贸易壁垒新规，常态化开展出口合规自查和产品检测认证。坚持市场多元化发展，在稳住传统市场的同时开拓新兴海外市场，分散单一市场经营风险。强化汇率风险管控意识，积极做好汇率、海运、原材料价格风险预判，合理灵活运用金融避险工具。</li>
+              <li>强化产业链配套体系，强化产业协同支撑。依托县域皮革产业基础，联动上下游企业完善原料收储、辅料供应、精深加工配套，搭建本地产业协作平台，推动企业共享生产、检测、环保公共资源，发挥产业集群效应。主动加强与政府有关部门的联系沟通，积极争取省州县外贸、技改扶持政策。</li>
+              <li>加强创新与品牌建设，提升外贸核心竞争力。稳步推进制革工艺技改升级，引入成熟技术和专业人才，提升产品品质与精细化水平。优化出口产品结构，逐步减少低端初级产品出口，大力发展高附加值成品皮革，打造差异化产品优势。改变单一贴牌出口模式，依托外贸平台开拓自主品牌出海渠道。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- 和政县 -->
+      <div class="county-card">
+        <div class="county-header">
+          <div class="county-icon">和</div>
+          <div><div class="county-name">和政县</div><div class="county-industry">乳制生物制品 · 特色农牧加工</div></div>
+        </div>
+        <div class="county-body">
+          <div class="ent-section-title">县域涉外经济发展现状</div>
+            <div class="ent-detail">
+              和政县涉外经济以乳制生物制品、特色农牧加工产业为主导，依托县域牦牛乳、牛羊等特色农牧资源基础，少数龙头企业实现稳定出口，产品销往欧美、中东、东南亚等海外市场，但整体外贸盘子体量偏小，发展基础较为薄弱，出口以酪蛋白等工业初级加工品为主，终端消费类自主品牌海外市场认可度不高，农特产品规模化出口受国际认证、跨境冷链等条件制约，多数特色产品仍停留在国内市场。此外，辖区外贸产业结构较为单一，主要依赖乳制生物制品单一支点，牛羊加工、宠物饲料、林果加工等产业外贸尚处在培育开拓阶段，外贸多点支撑格局尚未形成，县域存在跨境出口认证体系不完善、跨境冷链物流配套不足、涉外专业人才匮乏、外贸综合服务体系不成熟等诸多制约因素，多数市场主体仅有进出口资质，无实质出口实绩，整体抗风险能力与对外开放活力不足。
+            </div>
+          <div class="enterprise-block">
+            <div class="ent-name">和政华龙乳制品有限公司</div>
+
+            <div class="ent-section-title">涉外业务概况</div>
+            <div class="ent-detail">
+              成立于2005年5月，位于和政县循环经济产业园区，是运用现代生物技术精深加工高附加值酪蛋白酸盐、酪蛋白胨、酪蛋白肽、酸奶粉等系列产品的科技型企业。是农业产业化国家重点龙头企业、国家扶贫龙头企业、全国农产品加工出口示范企业、甘肃省省级绿色工厂、甘肃省"专精特新"中小企业。通过ISO9001、HACCP、食品安全管理体系、MUI清真食品保证体系等多项国际认证。公司自主研发的产品有酪蛋白酸盐、酪蛋白胨、酪蛋白肽和酸奶粉系列四大类产品10多个品种，销售网络覆盖全国并延伸拓展至欧盟、东南亚、美国等国际市场。
+            </div>
+
+            <div class="ent-section-title">风险困难</div>
+            <ul class="risk-list">
+              <li>品牌溢价与市场议价能力不足。企业出口以酪蛋白系列原料大宗供应为主，处于产业链中上游环节，多采用ODM、原料批发模式对接客户，缺乏海外终端自主品牌与直销渠道，产品附加值整体不高。利润空间同时受上游生鲜乳价格波动、下游客户压价双重挤压，市场议价权偏弱；客户群体集中于贸易商、下游生产厂商，对终端市场掌控力不足。</li>
+              <li>融资能力不足，资金缺口制约发展。融资渠道单一，主要依赖银行贷款与企业自筹资金，企业经营成本高、负担重。受行业特性影响，上游原料收购需现款结算、生产备货周期长，叠加外贸结汇回款滞后，资金占用规模大、周转效率偏低；随着涉外订单持续增长，流动资金缺口逐步扩大，难以匹配产能扩张、原料储备与市场开拓需求。</li>
+            </ul>
+
+            <div class="ent-section-title">对策建议</div>
+            <ul class="suggest-list">
+              <li>优化产品渠道布局，提升品牌溢价议价能力。坚持提品质、拓渠道，推动酪蛋白产品分级高质量发展，开发差异化细分品类提升产品附加值，弱化大宗原料同质化竞争。巩固现有贸易商、生产厂商客户基础的同时，拓展海外终端直销渠道，增强订单稳定性与市场掌控力。积极依托外贸平台、行业展会提升品牌海外认知度。</li>
+              <li>积极拓宽融资渠道，缓解资金流动性压力。主动对接涉农涉外贸专项信贷产品，积极争取政策贴息与增信支持，拓宽资金来源、降低融资成本。优化原料备货节奏与外贸结汇流程，提升资金周转效率，缓解流动资金压力。盘活现有资产提升信贷承载能力，保障产能扩张、工艺技改与市场布局资金需求。</li>
+              <li>引导树立汇率风险中性理念，针对美元、欧元结算敞口，合理运用远期结售汇等工具锁定汇兑成本，保障出口利润稳定。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- 永靖县 -->
+      <div class="county-card">
+        <div class="county-header">
+          <div class="county-icon">永</div>
+          <div><div class="county-name">永靖县</div><div class="county-industry">特色农产品 · 轻工纺织</div></div>
+        </div>
+        <div class="county-body">
+          <div class="ent-section-title">县域涉外经济发展现状</div>
+            <div class="ent-detail">
+              永靖县特色产业基底优良，拥有永靖百合、永靖黄芪两大获有机认证的地标性特色农产品，同步培育发展高原果蔬、生态水产、精品花卉等优势外向型产业，产品兼具绿色生态、品质优良的突出优势，市场认可度较高，具备良好的国际化发展潜质。近年来，全县依托兰洽会等重要对外开放经贸平台，常态化开展本土特色产品推介展示，主动对接整合国内外优质市场资源，探索畅通涉外经贸对接渠道、拓宽对外开放合作空间。总体来看，全县涉外经济仍处于初步培育发展阶段，发展短板较为突出，整体外贸经济体量偏小、涉外经营主体稀缺，尚未形成规模化的特色出口产业集群。涉外出口业务较为零散，以零星百合农产品、服饰加工出口为主，缺乏常态化、规模化的进出口支撑业务，对外开放基础较为薄弱，外贸内生发展动能不足，是县域涉外经济提质增效、扩容升级的重点突破区域。
+            </div>
+          <div class="enterprise-block">
+            <div class="ent-name">甘肃思琳服饰有限公司</div>
+
+            <div class="ent-section-title">涉外业务概况</div>
+            <div class="ent-detail">
+              成立于2023年10月，注册地位于永靖县刘家峡镇，注册资本500万元。核心主营羊毛衫、针织服装加工生产，具备编织、缝合、整烫、成品检验全流程生产线，经营模式主要以代加工及外贸订单为主，主要出口法国、日本、韩国等海外市场，有效填补了永靖县轻工纺织涉外产业空白。企业落地运营有效丰富了全县外贸业态，打破了县域单一农产品出口的格局。但受成立时间短、外贸经验不足、专业人才匮乏等因素制约，企业涉外发展仍处于起步摸索阶段。
+            </div>
+
+            <div class="ent-section-title">风险困难</div>
+            <ul class="risk-list">
+              <li>产品价值链偏低，海外渠道根基薄弱。公司主要以服装来料代加工为主，缺乏自主研发能力、自有产品体系与品牌布局，处于价值链低端环节，核心竞争力与利润主导权不足。当前企业涉外业务正处于起步阶段，海外客户根基薄弱，缺少长期稳定的深度合作大客户，订单获取主要依赖零散外贸订单，市场拓展以被动接单为主，主动开发能力不强，业务连续性难以得到有效保障。</li>
+              <li>汇率风险管理能力薄弱。当前人民币汇率双向波动成为常态，县域涉外主体外汇方面专业能力普遍较弱，企业管理层对汇率风险中性理念认识不到位，主动防范汇率风险的意愿不强，没有有效管控汇率风险的手段。企业缺乏对国际金融市场走势的敏锐研判能力，对远期结售汇等汇率避险工具了解不足、接受度不高，普遍不敢运用套期保值产品对冲风险，往往被动承担汇率波动造成的汇兑损失。</li>
+            </ul>
+
+            <div class="ent-section-title">对策建议</div>
+            <ul class="suggest-list">
+              <li>加强外贸综合发展能力。主动加强与商务、税务、外汇管理等部门的沟通对接，积极争取政策支持与业务指导。统筹组织企业参加境内专业纺织服装展会、跨境经贸洽谈会等市场拓展活动。企业应立足现有服装代加工基础稳步推进升级，从纯代工向参与设计参与过渡，结合订单优化工艺版型、积累设计经验，同步打造工厂品质口碑，逐步提升产品附加值与利润话语权。</li>
+              <li>强化汇率避险服务保障。深化汇企银协同联动，持续加大汇率避险宣传引导与实操辅导力度，联合银行机构常态化开展企业调研、外汇避险政策解读、产品推介与案例宣讲，引导外贸企业树牢汇率风险中性理念，提升主动管控汇率风险的意识与意愿。推动银行机构打造更具针对性的标准化汇率管理产品体系，做好外汇形势咨询、避险方案适配等配套服务。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- 东乡县 -->
+      <div class="county-card">
+        <div class="county-header">
+          <div class="county-icon">东</div>
+          <div><div class="county-name">东乡族自治县</div><div class="county-industry">清真食品精深加工 · 轻工制造</div></div>
+        </div>
+        <div class="county-body">
+          <div class="ent-section-title">县域涉外经济发展现状</div>
+            <div class="ent-detail">
+              东乡县涉外经济发展模式立足县域资源禀赋与产业基础，呈现"特色农畜产品精深加工与轻工制造双向发力"的格局：依托"东乡贡羊"等本土特色农牧资源，大力发展清真食品精深加工出口，抢抓"一带一路"机遇拓展伊斯兰国家市场；同时招商引资重点引进轻工纺织、新材料等劳动密集型外向型制造项目，培育多元外贸增长点。目前回香斋、恒驰新材料等企业产品已远销东南亚、中亚及欧美，外贸实现历史性突破。但全县涉外经济仍处于起步培育阶段，短板突出：出口企业体量偏小，订单规模有限，未形成稳定规模化出口；农畜产品以初级加工为主，附加值与品牌国际影响力偏弱；外贸专业人才、跨境物流等配套服务不足，产业集聚度低，尚未形成成熟规范的外向型产业体系，整体发展动能薄弱。
+            </div>
+          <div class="enterprise-block">
+            <div class="ent-name">临夏回香斋食品有限责任公司</div>
+
+            <div class="ent-section-title">涉外业务概况</div>
+            <div class="ent-detail">
+              成立于2022年，公司注册资本2350万元。立足本地牛、羊、鸡等原生态农牧资源，主打清真食品深加工，获国家专利攻克手抓羊肉常温保存3个月的储运难题，打造"伊伊、麦麦、穆穆、尕尕"四大产品系列，涵盖酱牛肉、东乡手抓羊肉和清真香肠等多款特色熟食，拥有4条专业化生产线，日产能约40吨，满产年产能约1.5万吨。作为东西部协作帮扶的本土特色企业，2024年8月与香港企业成功签约，实现农特产品出口零的突破。2025年签约东南亚优质客户，2026年实现规模化批量出口，产品已成功进入柬埔寨市场，并正稳步布局印度尼西亚、新加坡、马来西亚等地。
+            </div>
+
+            <div class="ent-section-title">风险困难</div>
+            <ul class="risk-list">
+              <li>国际贸易形势复杂多变，出口承压较为突出。在世界经济复苏乏力、国际贸易政策频繁调整的大背景下，国际市场需求波动不稳，全球经贸下行压力推高企业生产及跨境物流成本。贸易保护主义有所抬头，部分国家通过加征关税、设置技术性贸易壁垒等方式抬高准入门槛，直接增加了出口企业的合规成本与市场开拓难度。辖内外贸出口产品仍以初级产品、低附加值初加工产品为主，技术含量偏低、自主品牌缺失，在国际市场议价能力较弱。</li>
+              <li>外贸专业人才匮乏，涉外经营能力不足。企业缺少精通国际贸易实务、海外市场开拓、外语商务谈判、汇率风险管理等复合型外贸专业人才，现有涉外业务人员实操经验有限。受区位条件制约，高端外贸人才引进难、本土人才流失多，人才供给跟不上业务发展需求。县域报关退税、跨境法务等外贸配套服务资源不足，企业开展涉外业务多自行摸索，在开拓新兴市场、应对贸易壁垒、处置跨境纠纷时合规风险较高。</li>
+            </ul>
+
+            <div class="ent-section-title">对策建议</div>
+            <ul class="suggest-list">
+              <li>积极应对复杂国际贸易形势，夯实外贸稳增长基础。紧盯全球经贸动态及各国贸易政策变动，建立外贸风险预警机制，及时为企业提供政策解读、风险提示与合规指导。引导企业优化出口产品结构，摆脱初级产品出口依赖，加大产品精加工投入，提高产品质量，培育自主品牌，丰富出口品类，提升产品附加值与国际市场议价能力。支持企业实施市场多元化战略，稳固传统海外市场，积极开拓"一带一路"沿线等新兴市场。</li>
+              <li>加强外贸人才培育，提升企业涉外经营能力。通过政策引才、市场引才双向发力，依托招聘专场、专业猎头、人才引进政策等多元渠道，重点引进跨境商务、汇率风控、海外市场开拓等高端复合型人才。深耕内部人才培育，建立系统化、常态化人才培养机制，依托商务、外汇等部门资源开展外贸实务专题培训。优化内部人才配置机制，做到人岗相适、人尽其才。</li>
+              <li>针对企业出口起步阶段特点，前置辅导名录登记、国际收支申报基础知识，培育汇率风险管理意识，引导企业合理运用远期结售汇等工具对冲汇率风险。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- 积石山县 -->
+      <div class="county-card">
+        <div class="county-header">
+          <div class="county-icon">积</div>
+          <div><div class="county-name">积石山保安族东乡族撒拉族自治县</div><div class="county-industry">特色农产品 · 户外服饰轻工</div></div>
+        </div>
+        <div class="county-body">
+          <div class="ent-section-title">县域涉外经济发展现状</div>
+            <div class="ent-detail">
+              积石山县涉外经济依托本土生态资源禀赋与现有产业基础，正积极探索走出一条特色农产品加工出海与轻工制造双轮驱动的发展路径。一方面立足高海拔地理优势，重点培育中药材、高原夏菜、食用菌等特色出口品类；另一方面通过招商引资引入服装纺织等外向型轻工产业项目，持续拓展外贸增长空间。当前，全县涉外出口业务主要由招商引资入驻的甘肃拓奇实业有限公司支撑，产品主销日本等国际市场；中药饮片、高原蔬菜、食用菌等特色农产品出口仍处于探索培育阶段。整体来看，全县外贸发展仍处于起步阶段，存在诸多明显短板：出口企业整体规模偏小，农产品多以初级加工为主，外贸配套基础设施薄弱，产业集聚度不高，发展内生动能不足。
+            </div>
+          <div class="enterprise-block">
+            <div class="ent-name">甘肃拓奇实业有限公司</div>
+
+            <div class="ent-section-title">涉外业务概况</div>
+            <div class="ent-detail">
+              成立于2018年，是积石山县重点培育的劳动密集型生产企业与乡村就业工厂。拥有高新技术企业、科技型中小企业、专精特新中小企业资质，主要从事户外服饰、特种劳保服装、防护用品生产和内外贸销售，常年承接海外订单，主要出口国为日本，近几年境外营业规模稳步增长。积石山县涉外经济依托本土生态资源禀赋，正积极探索特色农产品加工出海与轻工制造双轮驱动发展路径，当前全县外贸发展仍处于起步阶段，出口企业整体规模偏小。
+            </div>
+
+            <div class="ent-section-title">风险困难</div>
+            <ul class="risk-list">
+              <li>中日贸易摩擦常态化，对日出口环境趋紧。2026年以来，中日贸易管控政策双向收紧，中方细化对日相关物资出口管控要求，日方同步修订《输出贸易管理令》，收紧对华相关设备、精密配件的出口审核标准，直接导致双边货物通关审查力度加大、通关周期拉长，企业出口的合规成本与时间成本持续攀升。日本持续推进供应链多元化战略，降低对华产业依存度，逐步分流、缩减中国户外服饰、劳保用品代工订单，企业对日核心出口订单的稳定性持续承压。</li>
+              <li>汇率风险管理意识薄弱，汇率波动应对能力不足。县域外贸企业普遍存在"重订单拓展、轻风险管控"的经营倾向，未建立常态化风控机制与专门管理岗位，相关工作多由财务人员兼职，缺乏事前汇率研判与对冲规划，风险应对滞后。企业对远期结售汇等避险金融工具认知运用不足，日常多采用即期结汇，难以锁定汇兑成本，整体抗风险能力偏弱。辖内银行外汇衍生品种类相对单一，大多沿用总行设计的衍生产品，创新性、针对性不足。</li>
+            </ul>
+
+            <div class="ent-section-title">对策建议</div>
+            <ul class="suggest-list">
+              <li>多向发力对冲国际贸易摩擦风险。企业应密切跟踪双边贸易政策动态，实施市场多元化战略，在巩固日本市场的同时积极开拓"一带一路"沿线国家和地区出口替代，拓宽出口空间，降低对日出口依存度，对冲订单分流风险。推动产品提质升级，提升产品附加值与不可替代性，深化与日方核心客户合作，稳定订单规模。拓宽关键物料采购渠道，完善本地产业链配套，缓解日方设备、配件出口管制带来的供应链压力。</li>
+              <li>有效规避汇率波动风险。企业应密切研判汇率波动趋势，加强汇率避险知识学习，结合自身经营实践经验，充分运用金融机构提供的各类风险规避工具，提前制定完善汇率风险应对预案。银行层面要优化外贸金融服务供给，加强汇率衍生产品的宣传普及，提升企业对汇率风险的预判能力，撬动企业运用避险工具的主动需求。引导企业建立健全汇率风险防范体系，逐步提升结算币种选择的议价能力。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- 康乐县 -->
+      <div class="county-card">
+        <div class="county-header">
+          <div class="county-icon">康</div>
+          <div><div class="county-name">康乐县</div><div class="county-industry">特色肉牛清真加工 · 农副产品</div></div>
+        </div>
+        <div class="county-body">
+          <div class="ent-section-title">县域涉外经济发展现状</div>
+            <div class="ent-detail">
+              康乐县涉外经济聚焦特色肉牛清真加工、农副产品优势产业出口，依托县域优质畜牧资源和规模化食用菌、农产品种植加工产业基础，形成双支柱外贸发展格局，是县域对外开放的核心支撑。县域外贸以清真牛肉制品、香菇、深加工产品以及蚕豆仁、种子等出口为主，出口市场集中在马来西亚、韩国等东南亚、东亚国家，外贸出口体量稳步提升，特色农畜产品、农副产品逐步打开国际市场。县域外贸发展仍以传统线下贸易为主，多数出口产品以初级加工品类为主，受制于跨境冷链物流配套不完善、外贸专业人才短缺、国际市场品牌影响力不足等因素，产业增值空间有限。同时县域外贸主体数量偏少，部分市场主体无实际出口实绩，外贸产业规模化程度不高，对外开放的深度和广度不足。
+            </div>
+          <div class="enterprise-block">
+            <div class="ent-name">甘肃兴锦禾农产品有限公司</div>
+
+            <div class="ent-section-title">涉外业务概况</div>
+            <div class="ent-detail">
+              成立于2023年8月，注册地为康乐县，核心主营农产品、农副产品、中草药收购销售、预包装食品销售，具备货物与食品进出口资质，是康乐县为数不多的本土自主外贸经营主体。依托本地农业资源开展农副产品、中药材收购销售，严格把控产品质量，持续优化产品种类，苏籽、南瓜籽、核桃、芸豆、蚕豆、孜然等农产品出口量稳定，得到国外客户的认可。企业积极开拓海外市场，持续搭建外贸业务体系，完善客户对接、单证跟单、进出口流程等全链条业务能力，逐步夯实出口业务运营基础，常年保持稳定出口规模。
+            </div>
+
+            <div class="ent-section-title">风险困难</div>
+            <ul class="risk-list">
+              <li>汇率波动加剧企业经营压力。人民币汇率双向波动加剧，企业出口产品主要以初加工农产品为主，附加值偏低、利润空间有限，汇率波动直接侵蚀企业微薄利润，人民币升值阶段易出现"签单盈利、结汇亏损"的倒挂现象。汇率走势不确定性加大对外报价难度，长周期大额订单难以精准核算成本收益，企业普遍"长单不敢接、大单不敢签"，制约海外市场拓展与长期客户维护。企业普遍缺乏有效汇率对冲手段，多采用即期结汇，无法提前锁定汇兑成本，导致盈利预期不稳。</li>
+              <li>出口品类结构单一，抗风险能力较弱。企业高度依赖苏籽、南瓜籽、蚕豆、芸豆等豆类和籽仁类初级产品，尚未充分挖掘本地丰富的果蔬、特色农牧资源，未能构建多元化农产品出口矩阵。出口产品同质化严重，同业竞争加剧，在国际市场议价能力偏弱，加之产业链条短、深加工产品少、附加值较低，抗市场波动风险不足。农产品出口面临日趋严苛的检验检疫、农残限量、绿色标准等技术性贸易壁垒，受单一出口品类制约，缺少替代产品对冲外部政策风险。</li>
+            </ul>
+
+            <div class="ent-section-title">对策建议</div>
+            <ul class="suggest-list">
+              <li>提升企业汇率风险管理能力。加大汇率避险政策宣讲与业务指导力度，引导出口企业树立风险中性理念，改变单一即期结汇的操作习惯。鼓励银行面向县域中小农产品出口企业推广远期结售汇、外汇期权等低成本汇率对冲产品，适当降低避险业务办理门槛。指导企业优化订单签约模式，合理缩短长单期限，在对外贸易合同中增设汇率波动调价条款，分摊汇兑损失。引导企业通过提升产品附加值、优化成本管控，增厚利润缓冲空间。</li>
+              <li>优化出口产业布局，增强外贸抗风险能力。依托县域农业资源优势，在巩固苏籽、南瓜籽、蚕豆、芸豆等优势籽仁杂豆出口的基础上，延伸农产品加工产业链，积极发展籽仁精选、果蔬速冻、脱水加工等深加工项目，探索培育新的出口增长点，增加产品附加值，破解初级产品同质化竞争难题。完善冷链仓储、跨境物流配套，健全农产品质量溯源体系，积极应对国外技术性贸易壁垒。主动开拓"一带一路"沿线农产品消费市场，形成多品种互补发展格局。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- 临夏县 -->
+      <div class="county-card">
+        <div class="county-header">
+          <div class="county-icon">县</div>
+          <div><div class="county-name">临夏县</div><div class="county-industry">康复医疗器械 · 特色农牧加工</div></div>
+        </div>
+        <div class="county-body">
+          <div class="ent-section-title">县域涉外经济发展现状</div>
+            <div class="ent-detail">
+              临夏县涉外经济主要以特色农牧加工、康复医疗器械出口为主，依托县域优质畜牧产业资源、清真产业基础与经开区轻工制造平台，持续拓宽对外开放领域，外贸业态逐步从传统农畜产品向外贸轻工新品类延伸。传统外贸以清真牛羊肉、速冻农牧初级加工品为主，主要出口中亚、中东、东南亚等"一带一路"沿线国家和地区；新兴领域以康复矫形器械出口为亮点，辖区甘肃梦特美矫形康复品有限公司主营矫形鞋、矫形鞋垫、足部康复辅具等产品，具备完整进出口资质，产品长期稳定出口美国，是全州唯一一家外商直接投资外向型制造企业，有效丰富了县域外贸产品品类。但全县涉外经济整体发展仍存在明显短板，自主品牌国际影响力低，外贸主体整体规模偏小，易受国际关税政策、海外市场波动影响，抗风险能力较弱。
+            </div>
+          <div class="enterprise-block">
+            <div class="ent-name">甘肃梦特美矫形康复品有限公司</div>
+
+            <div class="ent-section-title">涉外业务概况</div>
+            <div class="ent-detail">
+              成立于2014年，注册地位于临夏县临夏经济开发区，注册资本660万美元，是临夏州重点外商直接投资企业、外贸出口骨干企业。公司主营矫形康复产品研发、生产、定制销售及货物与技术进出口业务，核心产品包含功能性矫形鞋垫、康复矫形鞋靴、糖尿病足专用护理鞋、儿童步态矫正辅具等，可精准适配扁平足、高弓足、足底炎症、糖尿病足、术后足部康复、儿童步态异常等场景。是国家行业标准MZ/T 249-2025《糖尿病足鞋垫》起草单位，产品通过美国MEDICARE/PDAC权威认证，具备欧美市场准入资质，当前该企业产品主要出口美国，同时兼顾国内医疗机构、康复机构客户，且搭建线上远程定制系统。
+            </div>
+
+            <div class="ent-section-title">风险困难</div>
+            <ul class="risk-list">
+              <li>外贸壁垒冲击显著，美国核心市场持续承压。企业高度依赖美国出口市场，是制约发展的核心痛点。自2023年以来，美国对康复辅具类产品加征10%额外关税，直接导致企业对美出口综合成本平均上涨10%，产品价格竞争力大幅下滑。受关税政策影响，企业海外订单持续流失、原有市场份额不断压缩，外贸主业增长基本停滞，传统核心出口赛道发展受阻，外部市场不确定性持续攀升。</li>
+              <li>市场结构失衡，内外贸转型进展缓慢。企业长期形成"重出口、轻内销"的单一市场结构，对美国海外市场依赖度极高，市场布局抗风险韧性不足。在外贸环境持续恶化后，企业虽启动国内市场拓展计划，发力康复医疗、特殊人群护理、儿童康复等国内细分赛道，但起步较晚、国内渠道布局薄弱、品牌国内知名度不足，尚未形成稳定的国内营收增长点，内外贸市场均衡发展的转型成效不明显，短期内难以对冲外贸订单下滑带来的经营压力。</li>
+            </ul>
+
+            <div class="ent-section-title">对策建议</div>
+            <ul class="suggest-list">
+              <li>优化外贸市场布局，对冲美国关税壁垒。推动外贸市场多元化转型，摆脱单一市场制约，深耕"一带一路"沿线、中东、拉美等低关税、低壁垒海外市场，搭建多区域海外客户体系，逐步降低美国市场营收占比，对冲贸易政策波动风险。优化外贸成本模式，整合东部物流、报关资源，压缩出口物流与通关成本，抵消美国关税增量成本。发挥资质溢价优势，依托企业美国PDAC、MEDICARE认证资质，主打高端定制矫形辅具差异化产品，避开低端同质化价格竞争。</li>
+              <li>加快内外贸一体化转型，构建双循环市场格局。将国内市场打造为新的核心增长极，深耕本土细分赛道，依托糖尿病足鞋垫行业标准起草单位的资质优势，重点对接全国康复医院、残联机构、特殊儿童康复中心、养老护理机构，建立长期定点供货合作渠道。推进出口转内销标准衔接，落实"同线同标同质"生产，推动海外认证产品适配国内医疗康复标准。创新国内营销模式，依托线上定制系统，结合短视频、行业展会、康复行业沙龙等渠道，提升品牌国内知名度。</li>
+              <li>发挥FDI企业优势，用好资本项目外汇便利化政策，指导企业合规办理资本金结汇、利润汇出等业务。针对美元结算敞口，引导运用远期结售汇等工具对冲汇率风险，同时关注关税政策变动对外贸成本的影响。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- ========== 模块五：网点联系方式 ========== -->
+<div class="page" id="module5">
+  <div class="content-wrapper">
+    <div class="page-header">
+      <div class="module-tag">MODULE 05</div>
+      <h2>外汇业务网点及主管部门联系方式</h2>
+      <p class="page-desc">临夏州外汇指定银行网点及国家外汇管理局临夏州分局联系方式汇总。办理业务前建议电话确认网点营业时间、业务受理范围。</p>
+    </div>
+
+    <div class="section">
+      <h3 class="section-title">一、国家外汇管理局临夏州分局</h3>
+      <div class="bureau-card">
+        <div class="bureau-title">国家外汇管理局临夏州分局 · 外汇管理科</div>
+        <div class="bureau-contacts">
+          <div class="bureau-contact-item">
+            <div class="bc-label">经常项目业务</div>
+            <div class="bc-value">货物贸易、服务贸易、个人外汇业务咨询</div>
+            <div class="bc-tel">0930-6241067</div>
+          </div>
+          <div class="bureau-contact-item">
+            <div class="bc-label">资本项目业务</div>
+            <div class="bc-value">外债、外商投资等业务咨询</div>
+            <div class="bc-tel">0930-6241066</div>
+          </div>
+          <div class="bureau-contact-item">
+            <div class="bc-label">国际收支业务</div>
+            <div class="bc-value">汇率避险、间接申报、直接申报等</div>
+            <div class="bc-tel">0930-6241066</div>
+          </div>
+        </div>
+        <div class="bureau-footer">
+          <span>办公地点：甘肃省临夏回族自治州临夏市北滨河东路34号</span>
+          <span>咨询时间：工作日 上午08:30-12:00 / 下午14:30-18:00</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h3 class="section-title">二、临夏市外汇指定银行网点</h3>
+      <p style="font-size:13.5px;color:var(--text-muted);margin-bottom:16px;">临夏市为州府所在地，以下网点可办理完整的进出口外汇、结售汇及汇率避险产品业务。</p>
+
+      <div class="branch-card">
+        <div class="branch-icon">中</div>
+        <div class="branch-info">
+          <div class="branch-name">中国银行股份有限公司临夏分行 <span class="class-badge class-a">主力经办行</span></div>
+          <div class="branch-addr">甘肃省临夏州临夏市解放路53号</div>
+          <div class="branch-tel">0930-5916006（客服热线：95566）</div>
+          <div style="font-size:12px;color:var(--text-muted);margin-top:4px;">业务范围：国际收支申报、货物贸易收付汇、远期结售汇、期权等全部汇率避险产品，保函增信远期业务经办行</div>
+        </div>
+      </div>
+
+      <div class="branch-card">
+        <div class="branch-icon">工</div>
+        <div class="branch-info">
+          <div class="branch-name">中国工商银行股份有限公司临夏分行</div>
+          <div class="branch-addr">甘肃省临夏州临夏市团结路50号</div>
+          <div class="branch-tel">0930-6212208</div>
+        </div>
+      </div>
+
+      <div class="branch-card">
+        <div class="branch-icon">工</div>
+        <div class="branch-info">
+          <div class="branch-name">中国工商银行股份有限公司解放路支行</div>
+          <div class="branch-addr">甘肃省临夏州临夏市解放路83号</div>
+          <div class="branch-tel">0930-6313196</div>
+        </div>
+      </div>
+
+      <div class="branch-card">
+        <div class="branch-icon">农</div>
+        <div class="branch-info">
+          <div class="branch-name">中国农业银行股份有限公司临夏分行</div>
+          <div class="branch-addr">甘肃省临夏州临夏市北大街11号</div>
+          <div class="branch-tel">0930-6211484</div>
+        </div>
+      </div>
+
+      <div class="branch-card">
+        <div class="branch-icon">农</div>
+        <div class="branch-info">
+          <div class="branch-name">中国农业银行股份有限公司临夏市支行</div>
+          <div class="branch-addr">甘肃省临夏州临夏市解放路75号</div>
+          <div class="branch-tel">0930-6313560</div>
+        </div>
+      </div>
+
+      <div class="branch-card">
+        <div class="branch-icon">建</div>
+        <div class="branch-info">
+          <div class="branch-name">中国建设银行股份有限公司临夏分行</div>
+          <div class="branch-addr">甘肃省临夏州临夏市城北街道凤林社区团结路34号</div>
+          <div class="branch-tel">0930-6214090</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h3 class="section-title">三、各县外汇业务网点</h3>
+      <p style="font-size:13.5px;color:var(--text-muted);margin-bottom:16px;">县域网点多数受理企业外汇材料收集，跨境结算、远期结售汇等衍生产品需提交临夏市州级分行国际业务部办理。</p>
+
+      <div class="subsection-title">广河县</div>
+      <div class="branch-card">
+        <div class="branch-icon">工</div>
+        <div class="branch-info">
+          <div class="branch-name">中国工商银行股份有限公司广河支行</div>
+          <div class="branch-addr">甘肃省临夏州广河县河北新区广通大道国际花园1号楼一楼</div>
+          <div class="branch-tel"><span class="no-tel">请致电客服热线 95588 咨询</span></div>
+        </div>
+      </div>
+
+      <div class="subsection-title">永靖县</div>
+      <div class="branch-card">
+        <div class="branch-icon">工</div>
+        <div class="branch-info">
+          <div class="branch-name">中国工商银行股份有限公司永靖支行</div>
+          <div class="branch-addr">甘肃省临夏州永靖县刘家峡镇川东社区川中路21号</div>
+          <div class="branch-tel">0930-8832412</div>
+        </div>
+      </div>
+
+      <div class="subsection-title">东乡族自治县</div>
+      <div class="branch-card">
+        <div class="branch-icon">工</div>
+        <div class="branch-info">
+          <div class="branch-name">中国工商银行股份有限公司临夏东乡支行</div>
+          <div class="branch-addr">甘肃省临夏州东乡县锁南镇东西大街财政局一楼</div>
+          <div class="branch-tel">0930-7122196</div>
+        </div>
+      </div>
+
+      <div class="subsection-title">积石山保安族东乡族撒拉族自治县</div>
+      <div class="branch-card">
+        <div class="branch-icon">农</div>
+        <div class="branch-info">
+          <div class="branch-name">中国农业银行股份有限公司积石山保安族东乡族撒拉族自治县支行</div>
+          <div class="branch-addr">甘肃省临夏州积石山县吹麻滩镇临夏路</div>
+          <div class="branch-tel">0930-6213204</div>
+        </div>
+      </div>
+      <div class="branch-card">
+        <div class="branch-icon">建</div>
+        <div class="branch-info">
+          <div class="branch-name">中国建设银行股份有限公司积石山支行</div>
+          <div class="branch-addr">甘肃省临夏州积石山县吹麻滩镇广场社区临夏路38号1栋商铺1层101室</div>
+          <div class="branch-tel">0930-7766758</div>
+        </div>
+      </div>
+
+      <div class="subsection-title">康乐县</div>
+      <div class="branch-card">
+        <div class="branch-icon">农</div>
+        <div class="branch-info">
+          <div class="branch-name">中国农业银行股份有限公司康乐县支行</div>
+          <div class="branch-addr">甘肃省临夏州康乐县西街68号</div>
+          <div class="branch-tel">0930-6213770</div>
+        </div>
+      </div>
+
+      <div class="subsection-title">临夏县</div>
+      <div class="branch-card">
+        <div class="branch-icon">工</div>
+        <div class="branch-info">
+          <div class="branch-name">中国工商银行股份有限公司临夏开发区支行</div>
+          <div class="branch-addr">甘肃省临夏州临夏县双城新区莲花路西侧政达商厦B座一楼</div>
+          <div class="branch-tel">0930-3223568</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="tip-box note">
+        <strong>说明：</strong>本手册仅供企业学习参考，业务办理以最新国家外汇管理法律法规、银行实操要求为准。办理业务前建议提前电话确认网点营业时间及业务受理范围。
+      </div>
+    </div>
+  </div>
+</div>
+
+</div>
+
+<button class="back-top" id="backTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 15 12 9 6 15"/></svg>
+</button>
+
+<script>
+function showPage(pageId) {
+  document.querySelectorAll('.page').forEach(function(p) { p.classList.remove('active'); });
+  document.getElementById(pageId).classList.add('active');
+  document.querySelectorAll('.nav-item').forEach(function(n) { n.classList.remove('active'); });
+  window.scrollTo({top: 0, behavior: 'smooth'});
+  document.getElementById('sidebar').classList.remove('open');
+}
+function toggleGroup(groupId) {
+  var group = document.getElementById(groupId);
+  group.classList.toggle('open');
+}
+function toggleSidebar() {
+  document.getElementById('sidebar').classList.toggle('open');
+}
+window.addEventListener('scroll', function() {
+  var btn = document.getElementById('backTop');
+  if (window.scrollY > 400) { btn.classList.add('show'); } else { btn.classList.remove('show'); }
+});
+document.getElementById('group1').classList.add('open');
+</script>
+
+</body>
+</html>
